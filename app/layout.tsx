@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Lato, Newsreader, Nunito_Sans } from "next/font/google";
+import { Albert_Sans, Lato } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PrivacyModal from "@/components/PrivacyModal";
@@ -10,20 +10,11 @@ import "@/styles/index.css";
 import "@/styles/case-ledger.css";
 import "@/styles/warm-intelligence.css";
 
-// Newsreader gives the marketing pages an editorial display voice. Nunito Sans
-// supports marketing body copy and navigation, while Lato is scoped to CPQ.
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-newsreader",
-  display: "swap",
-});
-
-const nunitoSans = Nunito_Sans({
+// Albert Sans is the public website type system. Lato remains scoped to CPQ.
+const albertSans = Albert_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-nunito-sans",
+  variable: "--font-albert-sans",
   display: "swap",
 });
 
@@ -95,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     // this element before React hydrates, and that difference is intended.
     <html
       lang="en"
-      className={`${newsreader.variable} ${nunitoSans.variable} ${lato.variable}`}
+      className={`${albertSans.variable} ${lato.variable}`}
       suppressHydrationWarning
     >
       <head>

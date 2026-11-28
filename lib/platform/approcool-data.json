@@ -1,0 +1,1917 @@
+{
+  "products": [
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Product family": "Positive temperature",
+      "Nominal size": 3.0,
+      "Size unit": "TR",
+      "Compressor type": "Scroll",
+      "Cooling method": "Air",
+      "Application": "Banana ripening"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Product family": "Positive temperature",
+      "Nominal size": 7.0,
+      "Size unit": "TR",
+      "Compressor type": "Scroll",
+      "Cooling method": "Air",
+      "Application": "Produce cold rooms"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Product family": "Negative temperature",
+      "Nominal size": 3.0,
+      "Size unit": "HP",
+      "Compressor type": "Hermetic",
+      "Cooling method": "Air",
+      "Application": "Frozen vegetables"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Product family": "Negative temperature",
+      "Nominal size": 5.0,
+      "Size unit": "HP",
+      "Compressor type": "Hermetic",
+      "Cooling method": "Air",
+      "Application": "Ice cream storage"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Product family": "Semi-hermetic",
+      "Nominal size": 15.0,
+      "Size unit": "HP",
+      "Compressor type": "Semi-hermetic",
+      "Cooling method": "Air",
+      "Application": "Seafood cold storage"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Product family": "Semi-hermetic",
+      "Nominal size": 25.0,
+      "Size unit": "HP",
+      "Compressor type": "Semi-hermetic",
+      "Cooling method": "Water",
+      "Application": "Process chilling"
+    }
+  ],
+  "routing": [
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.65
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.1
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.75
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 1.3
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.35
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.75
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.28
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.87
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 1.51
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.41
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.86
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.45
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.99
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 1.72
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.46
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 0.96
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.63
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 1.11
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 1.92
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.52
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 1.07
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.8
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 1.23
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 2.13
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.57
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Sequence": 10.0,
+      "Work center ID": "WC-FRAME",
+      "Operation": "Frame preparation",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 1.17
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Sequence": 20.0,
+      "Work center ID": "WC-BRAZE",
+      "Operation": "Piping and brazing",
+      "Setup h / batch": 0.75,
+      "Run h / unit": 1.98
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Sequence": 30.0,
+      "Work center ID": "WC-ELEC",
+      "Operation": "Electrical assembly",
+      "Setup h / batch": 0.5,
+      "Run h / unit": 1.35
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Sequence": 40.0,
+      "Work center ID": "WC-TEST",
+      "Operation": "Leak and performance test",
+      "Setup h / batch": 1.0,
+      "Run h / unit": 2.34
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Sequence": 50.0,
+      "Work center ID": "WC-PACK",
+      "Operation": "Final inspection and packing",
+      "Setup h / batch": 0.25,
+      "Run h / unit": 0.63
+    }
+  ],
+  "bom": [
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "COMP-PT03",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "COIL-PT03",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 0.8,
+      "Usage unit": "kg"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "COMP-PT07",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "COIL-PT07",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 1.2,
+      "Usage unit": "kg"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "COMP-NT03",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "COIL-NT03",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 0.9,
+      "Usage unit": "kg"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "COMP-NT05",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "COIL-NT05",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 1.3,
+      "Usage unit": "kg"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "COMP-SH15",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "COIL-SH15",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 2.0,
+      "Usage unit": "kg"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "COMP-SH25",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "COIL-SH25",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "FRAME-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "CONTROL-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "PACK-KIT",
+      "Qty / unit": 1.0,
+      "Usage unit": "each"
+    },
+    {
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Cost item ID": "COPPER-PIPE",
+      "Qty / unit": 3.0,
+      "Usage unit": "kg"
+    }
+  ],
+  "rates": [
+    {
+      "Cost item ID": "COMP-PT03",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-PT-03",
+      "Rate basis": "each",
+      "Rate (INR)": 23400.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-PT03",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-PT-03",
+      "Rate basis": "each",
+      "Rate (INR)": 9200.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COMP-PT07",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-PT-07",
+      "Rate basis": "each",
+      "Rate (INR)": 41200.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-PT07",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-PT-07",
+      "Rate basis": "each",
+      "Rate (INR)": 16600.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COMP-NT03",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-NT-03",
+      "Rate basis": "each",
+      "Rate (INR)": 27400.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-NT03",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-NT-03",
+      "Rate basis": "each",
+      "Rate (INR)": 10400.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COMP-NT05",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-NT-05",
+      "Rate basis": "each",
+      "Rate (INR)": 36900.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-NT05",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-NT-05",
+      "Rate basis": "each",
+      "Rate (INR)": 12700.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COMP-SH15",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-SH-15",
+      "Rate basis": "each",
+      "Rate (INR)": 101000.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-SH15",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-SH-15",
+      "Rate basis": "each",
+      "Rate (INR)": 29000.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COMP-SH25",
+      "Cost type": "Material",
+      "Description": "Compressor for DEMO-SH-25",
+      "Rate basis": "each",
+      "Rate (INR)": 146000.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COIL-SH25",
+      "Cost type": "Material",
+      "Description": "Heat exchanger for DEMO-SH-25",
+      "Rate basis": "each",
+      "Rate (INR)": 45000.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "FRAME-KIT",
+      "Cost type": "Material",
+      "Description": "Powder-coated frame kit",
+      "Rate basis": "each",
+      "Rate (INR)": 2340.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "CONTROL-KIT",
+      "Cost type": "Material",
+      "Description": "Controls and wiring kit",
+      "Rate basis": "each",
+      "Rate (INR)": 2760.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "PACK-KIT",
+      "Cost type": "Material",
+      "Description": "Shipping pack",
+      "Rate basis": "each",
+      "Rate (INR)": 620.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "COPPER-PIPE",
+      "Cost type": "Material",
+      "Description": "Copper pipe stock",
+      "Rate basis": "kg",
+      "Rate (INR)": 920.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "WC-FRAME",
+      "Cost type": "Work center",
+      "Description": "Frame preparation",
+      "Rate basis": "hour",
+      "Rate (INR)": 620.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "WC-BRAZE",
+      "Cost type": "Work center",
+      "Description": "Piping and brazing",
+      "Rate basis": "hour",
+      "Rate (INR)": 850.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "WC-ELEC",
+      "Cost type": "Work center",
+      "Description": "Electrical assembly",
+      "Rate basis": "hour",
+      "Rate (INR)": 710.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "WC-TEST",
+      "Cost type": "Work center",
+      "Description": "Leak and performance test",
+      "Rate basis": "hour",
+      "Rate (INR)": 1050.0,
+      "Effective date": "2026-11-16"
+    },
+    {
+      "Cost item ID": "WC-PACK",
+      "Cost type": "Work center",
+      "Description": "Final inspection and packing",
+      "Rate basis": "hour",
+      "Rate (INR)": 380.0,
+      "Effective date": "2026-11-16"
+    }
+  ],
+  "stock": [
+    {
+      "Cost item ID": "COMP-PT03",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 26.0,
+      "Stock unit": "each",
+      "Replenishment days": 3.0
+    },
+    {
+      "Cost item ID": "COIL-PT03",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 28.0,
+      "Stock unit": "each",
+      "Replenishment days": 3.0
+    },
+    {
+      "Cost item ID": "COMP-PT07",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 8.0,
+      "Stock unit": "each",
+      "Replenishment days": 8.0
+    },
+    {
+      "Cost item ID": "COIL-PT07",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 13.0,
+      "Stock unit": "each",
+      "Replenishment days": 5.0
+    },
+    {
+      "Cost item ID": "COMP-NT03",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 22.0,
+      "Stock unit": "each",
+      "Replenishment days": 4.0
+    },
+    {
+      "Cost item ID": "COIL-NT03",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 27.0,
+      "Stock unit": "each",
+      "Replenishment days": 4.0
+    },
+    {
+      "Cost item ID": "COMP-NT05",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 10.0,
+      "Stock unit": "each",
+      "Replenishment days": 7.0
+    },
+    {
+      "Cost item ID": "COIL-NT05",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 18.0,
+      "Stock unit": "each",
+      "Replenishment days": 6.0
+    },
+    {
+      "Cost item ID": "COMP-SH15",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 4.0,
+      "Stock unit": "each",
+      "Replenishment days": 12.0
+    },
+    {
+      "Cost item ID": "COIL-SH15",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 6.0,
+      "Stock unit": "each",
+      "Replenishment days": 8.0
+    },
+    {
+      "Cost item ID": "COMP-SH25",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 2.0,
+      "Stock unit": "each",
+      "Replenishment days": 18.0
+    },
+    {
+      "Cost item ID": "COIL-SH25",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 5.0,
+      "Stock unit": "each",
+      "Replenishment days": 14.0
+    },
+    {
+      "Cost item ID": "FRAME-KIT",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 62.0,
+      "Stock unit": "each",
+      "Replenishment days": 5.0
+    },
+    {
+      "Cost item ID": "CONTROL-KIT",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 55.0,
+      "Stock unit": "each",
+      "Replenishment days": 7.0
+    },
+    {
+      "Cost item ID": "PACK-KIT",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 70.0,
+      "Stock unit": "each",
+      "Replenishment days": 2.0
+    },
+    {
+      "Cost item ID": "COPPER-PIPE",
+      "Snapshot date": "2026-11-18",
+      "Unallocated stock": 48.0,
+      "Stock unit": "kg",
+      "Replenishment days": 3.0
+    }
+  ],
+  "capacity": [
+    {
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-FRAME",
+      "Shift hours": 16.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-BRAZE",
+      "Shift hours": 16.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-ELEC",
+      "Shift hours": 16.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-TEST",
+      "Shift hours": 16.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-PACK",
+      "Shift hours": 16.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-FRAME",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-BRAZE",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-ELEC",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-TEST",
+      "Shift hours": 32.0,
+      "Downtime h": 2.0
+    },
+    {
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-PACK",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-FRAME",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-BRAZE",
+      "Shift hours": 36.0,
+      "Downtime h": 4.0
+    },
+    {
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-ELEC",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-TEST",
+      "Shift hours": 32.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-PACK",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-07",
+      "Work center ID": "WC-FRAME",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-07",
+      "Work center ID": "WC-BRAZE",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-07",
+      "Work center ID": "WC-ELEC",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-07",
+      "Work center ID": "WC-TEST",
+      "Shift hours": 32.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-07",
+      "Work center ID": "WC-PACK",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-14",
+      "Work center ID": "WC-FRAME",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-14",
+      "Work center ID": "WC-BRAZE",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-14",
+      "Work center ID": "WC-ELEC",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-14",
+      "Work center ID": "WC-TEST",
+      "Shift hours": 32.0,
+      "Downtime h": 0.0
+    },
+    {
+      "Week starting": "2026-12-14",
+      "Work center ID": "WC-PACK",
+      "Shift hours": 36.0,
+      "Downtime h": 0.0
+    }
+  ],
+  "jobs": [
+    {
+      "Booking ID": "OPEN-101",
+      "Order ID": "SO-DEMO-81",
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-FRAME",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Order qty": 10.0,
+      "Remaining h": 8.0,
+      "Promised dispatch": "2026-11-20"
+    },
+    {
+      "Booking ID": "OPEN-102",
+      "Order ID": "SO-DEMO-82",
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-BRAZE",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Order qty": 11.0,
+      "Remaining h": 12.0,
+      "Promised dispatch": "2026-11-20"
+    },
+    {
+      "Booking ID": "OPEN-103",
+      "Order ID": "SO-DEMO-83",
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-ELEC",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Order qty": 12.0,
+      "Remaining h": 12.0,
+      "Promised dispatch": "2026-11-20"
+    },
+    {
+      "Booking ID": "OPEN-104",
+      "Order ID": "SO-DEMO-84",
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-TEST",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Order qty": 13.0,
+      "Remaining h": 15.0,
+      "Promised dispatch": "2026-11-20"
+    },
+    {
+      "Booking ID": "OPEN-105",
+      "Order ID": "SO-DEMO-85",
+      "Week starting": "2026-11-16",
+      "Work center ID": "WC-PACK",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Order qty": 14.0,
+      "Remaining h": 5.0,
+      "Promised dispatch": "2026-11-20"
+    },
+    {
+      "Booking ID": "OPEN-106",
+      "Order ID": "SO-DEMO-86",
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-FRAME",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Order qty": 13.0,
+      "Remaining h": 20.0,
+      "Promised dispatch": "2026-11-27"
+    },
+    {
+      "Booking ID": "OPEN-107",
+      "Order ID": "SO-DEMO-87",
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-BRAZE",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Order qty": 14.0,
+      "Remaining h": 27.0,
+      "Promised dispatch": "2026-11-27"
+    },
+    {
+      "Booking ID": "OPEN-108",
+      "Order ID": "SO-DEMO-88",
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-ELEC",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Order qty": 15.0,
+      "Remaining h": 18.0,
+      "Promised dispatch": "2026-11-27"
+    },
+    {
+      "Booking ID": "OPEN-109",
+      "Order ID": "SO-DEMO-89",
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-TEST",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Order qty": 16.0,
+      "Remaining h": 29.0,
+      "Promised dispatch": "2026-11-27"
+    },
+    {
+      "Booking ID": "OPEN-110",
+      "Order ID": "SO-DEMO-90",
+      "Week starting": "2026-11-23",
+      "Work center ID": "WC-PACK",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Order qty": 17.0,
+      "Remaining h": 9.0,
+      "Promised dispatch": "2026-11-27"
+    },
+    {
+      "Booking ID": "OPEN-111",
+      "Order ID": "SO-DEMO-91",
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-FRAME",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Order qty": 16.0,
+      "Remaining h": 14.0,
+      "Promised dispatch": "2026-12-04"
+    },
+    {
+      "Booking ID": "OPEN-112",
+      "Order ID": "SO-DEMO-92",
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-BRAZE",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Order qty": 17.0,
+      "Remaining h": 13.0,
+      "Promised dispatch": "2026-12-04"
+    },
+    {
+      "Booking ID": "OPEN-113",
+      "Order ID": "SO-DEMO-93",
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-ELEC",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Order qty": 18.0,
+      "Remaining h": 14.0,
+      "Promised dispatch": "2026-12-04"
+    },
+    {
+      "Booking ID": "OPEN-114",
+      "Order ID": "SO-DEMO-94",
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-TEST",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Order qty": 19.0,
+      "Remaining h": 8.0,
+      "Promised dispatch": "2026-12-04"
+    },
+    {
+      "Booking ID": "OPEN-115",
+      "Order ID": "SO-DEMO-95",
+      "Week starting": "2026-11-30",
+      "Work center ID": "WC-PACK",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Order qty": 20.0,
+      "Remaining h": 7.0,
+      "Promised dispatch": "2026-12-04"
+    }
+  ],
+  "signals": [
+    {
+      "Signal ID": "SIG-201",
+      "RFQ ID": "RFQ-1001",
+      "Observed on": "2026-08-02",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 4.0,
+      "Price / unit (INR)": 46200.0,
+      "Dispatch by": "2026-08-21",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-202",
+      "RFQ ID": "RFQ-1003",
+      "Observed on": "2026-08-08",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Signal type": "Comparable offer",
+      "Quantity": 6.0,
+      "Price / unit (INR)": 51700.0,
+      "Dispatch by": "2026-08-27",
+      "Comparability": "Partial",
+      "Comparison note": "Different dispatch window"
+    },
+    {
+      "Signal ID": "SIG-203",
+      "RFQ ID": "RFQ-1005",
+      "Observed on": "2026-08-14",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 5.0,
+      "Price / unit (INR)": 174500.0,
+      "Dispatch by": "2026-09-02",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-204",
+      "RFQ ID": "RFQ-1007",
+      "Observed on": "2026-08-20",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Signal type": "No benchmark",
+      "Quantity": 12.0,
+      "Price / unit (INR)": null,
+      "Dispatch by": null,
+      "Comparability": "Unavailable",
+      "Comparison note": "No price shared"
+    },
+    {
+      "Signal ID": "SIG-205",
+      "RFQ ID": "RFQ-1009",
+      "Observed on": "2026-08-26",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 14.0,
+      "Price / unit (INR)": 52100.0,
+      "Dispatch by": "2026-09-14",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-206",
+      "RFQ ID": "RFQ-1011",
+      "Observed on": "2026-09-01",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Signal type": "Comparable offer",
+      "Quantity": 13.0,
+      "Price / unit (INR)": 169000.0,
+      "Dispatch by": "2026-09-20",
+      "Comparability": "Partial",
+      "Comparison note": "Different dispatch window"
+    },
+    {
+      "Signal ID": "SIG-207",
+      "RFQ ID": "RFQ-1013",
+      "Observed on": "2026-09-07",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 8.0,
+      "Price / unit (INR)": 49100.0,
+      "Dispatch by": "2026-09-26",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-208",
+      "RFQ ID": "RFQ-1015",
+      "Observed on": "2026-09-13",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Signal type": "Comparable offer",
+      "Quantity": 10.0,
+      "Price / unit (INR)": 50400.0,
+      "Dispatch by": "2026-10-02",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-209",
+      "RFQ ID": "RFQ-1017",
+      "Observed on": "2026-09-19",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 9.0,
+      "Price / unit (INR)": 170400.0,
+      "Dispatch by": "2026-10-08",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-210",
+      "RFQ ID": "RFQ-1019",
+      "Observed on": "2026-09-25",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Signal type": "No benchmark",
+      "Quantity": 20.0,
+      "Price / unit (INR)": null,
+      "Dispatch by": null,
+      "Comparability": "Unavailable",
+      "Comparison note": "No price shared"
+    },
+    {
+      "Signal ID": "SIG-211",
+      "RFQ ID": "RFQ-1021",
+      "Observed on": "2026-10-01",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 22.0,
+      "Price / unit (INR)": 55600.0,
+      "Dispatch by": "2026-10-20",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-212",
+      "RFQ ID": "RFQ-1023",
+      "Observed on": "2026-10-07",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Signal type": "Comparable offer",
+      "Quantity": 21.0,
+      "Price / unit (INR)": 164900.0,
+      "Dispatch by": "2026-10-26",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-213",
+      "RFQ ID": "RFQ-1025",
+      "Observed on": "2026-10-13",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 6.0,
+      "Price / unit (INR)": 47900.0,
+      "Dispatch by": "2026-11-01",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-214",
+      "RFQ ID": "RFQ-1027",
+      "Observed on": "2026-10-19",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Signal type": "Comparable offer",
+      "Quantity": 8.0,
+      "Price / unit (INR)": 53800.0,
+      "Dispatch by": "2026-11-07",
+      "Comparability": "Partial",
+      "Comparison note": "Different dispatch window"
+    },
+    {
+      "Signal ID": "SIG-215",
+      "RFQ ID": "RFQ-1029",
+      "Observed on": "2026-10-25",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Signal type": "Buyer target",
+      "Quantity": 7.0,
+      "Price / unit (INR)": 166300.0,
+      "Dispatch by": "2026-11-13",
+      "Comparability": "Comparable",
+      "Comparison note": "Same unit configuration"
+    },
+    {
+      "Signal ID": "SIG-216",
+      "RFQ ID": "RFQ-1030",
+      "Observed on": "2026-11-17",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Signal type": "No benchmark",
+      "Quantity": 8.0,
+      "Price / unit (INR)": null,
+      "Dispatch by": null,
+      "Comparability": "Unavailable",
+      "Comparison note": "No price shared"
+    }
+  ],
+  "quotes": [
+    {
+      "RFQ ID": "RFQ-1001",
+      "Quote ID": "Q-1001",
+      "Quote date": "2026-08-03",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Produce Distributor",
+      "Quantity": 4.0,
+      "Quote / unit (INR)": 47100.0,
+      "Est. cost / unit (INR)": 39100.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-08-17",
+      "Order ID": "SO-HIST-1001",
+      "Actual dispatch": "2026-08-17",
+      "Actual cost / unit (INR)": 37927.0
+    },
+    {
+      "RFQ ID": "RFQ-1002",
+      "Quote ID": "Q-1002",
+      "Quote date": "2026-08-06",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Demo customer": "Demo Dairy Integrator",
+      "Quantity": 5.0,
+      "Quote / unit (INR)": 80900.0,
+      "Est. cost / unit (INR)": 66700.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Lead time",
+      "Quoted dispatch": "2026-08-24",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1003",
+      "Quote ID": "Q-1003",
+      "Quote date": "2026-08-09",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Frozen Foods",
+      "Quantity": 6.0,
+      "Quote / unit (INR)": 53900.0,
+      "Est. cost / unit (INR)": 44300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-08-31",
+      "Order ID": "SO-HIST-1003",
+      "Actual dispatch": "2026-08-29",
+      "Actual cost / unit (INR)": 44300.0
+    },
+    {
+      "RFQ ID": "RFQ-1004",
+      "Quote ID": "Q-1004",
+      "Quote date": "2026-08-12",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Demo customer": "Demo Cold Chain EPC",
+      "Quantity": 4.0,
+      "Quote / unit (INR)": 72800.0,
+      "Est. cost / unit (INR)": 58300.0,
+      "Outcome": "No decision",
+      "Outcome reason": "Project deferred",
+      "Quoted dispatch": "2026-09-07",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1005",
+      "Quote ID": "Q-1005",
+      "Quote date": "2026-08-15",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Demo customer": "Demo Seafood Processor",
+      "Quantity": 5.0,
+      "Quote / unit (INR)": 178100.0,
+      "Est. cost / unit (INR)": 142800.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-08-29",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1006",
+      "Quote ID": "Q-1006",
+      "Quote date": "2026-08-18",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Demo customer": "Demo Process Cooling",
+      "Quantity": 6.0,
+      "Quote / unit (INR)": 258000.0,
+      "Est. cost / unit (INR)": 206300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-09-05",
+      "Order ID": "SO-HIST-1006",
+      "Actual dispatch": "2026-09-03",
+      "Actual cost / unit (INR)": 200111.0
+    },
+    {
+      "RFQ ID": "RFQ-1007",
+      "Quote ID": "Q-1007",
+      "Quote date": "2026-08-21",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Produce Distributor",
+      "Quantity": 12.0,
+      "Quote / unit (INR)": 50700.0,
+      "Est. cost / unit (INR)": 39100.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-09-12",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1008",
+      "Quote ID": "Q-1008",
+      "Quote date": "2026-08-24",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Demo customer": "Demo Dairy Integrator",
+      "Quantity": 13.0,
+      "Quote / unit (INR)": 79900.0,
+      "Est. cost / unit (INR)": 66700.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-09-19",
+      "Order ID": "SO-HIST-1008",
+      "Actual dispatch": "2026-09-22",
+      "Actual cost / unit (INR)": 66700.0
+    },
+    {
+      "RFQ ID": "RFQ-1009",
+      "Quote ID": "Q-1009",
+      "Quote date": "2026-08-27",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Frozen Foods",
+      "Quantity": 14.0,
+      "Quote / unit (INR)": 53200.0,
+      "Est. cost / unit (INR)": 44300.0,
+      "Outcome": "No decision",
+      "Outcome reason": "Project deferred",
+      "Quoted dispatch": "2026-09-10",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1010",
+      "Quote ID": "Q-1010",
+      "Quote date": "2026-08-30",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Demo customer": "Demo Cold Chain EPC",
+      "Quantity": 12.0,
+      "Quote / unit (INR)": 71900.0,
+      "Est. cost / unit (INR)": 58300.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Lead time",
+      "Quoted dispatch": "2026-09-17",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1011",
+      "Quote ID": "Q-1011",
+      "Quote date": "2026-09-02",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Demo customer": "Demo Seafood Processor",
+      "Quantity": 13.0,
+      "Quote / unit (INR)": 176000.0,
+      "Est. cost / unit (INR)": 142800.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-09-24",
+      "Order ID": "SO-HIST-1011",
+      "Actual dispatch": "2026-09-27",
+      "Actual cost / unit (INR)": 138516.0
+    },
+    {
+      "RFQ ID": "RFQ-1012",
+      "Quote ID": "Q-1012",
+      "Quote date": "2026-09-05",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Demo customer": "Demo Process Cooling",
+      "Quantity": 14.0,
+      "Quote / unit (INR)": 255000.0,
+      "Est. cost / unit (INR)": 206300.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Lead time",
+      "Quoted dispatch": "2026-10-01",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1013",
+      "Quote ID": "Q-1013",
+      "Quote date": "2026-09-08",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Produce Distributor",
+      "Quantity": 8.0,
+      "Quote / unit (INR)": 50100.0,
+      "Est. cost / unit (INR)": 39100.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-09-22",
+      "Order ID": "SO-HIST-1013",
+      "Actual dispatch": "2026-09-22",
+      "Actual cost / unit (INR)": 39100.0
+    },
+    {
+      "RFQ ID": "RFQ-1014",
+      "Quote ID": "Q-1014",
+      "Quote date": "2026-09-11",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Demo customer": "Demo Dairy Integrator",
+      "Quantity": 9.0,
+      "Quote / unit (INR)": 85900.0,
+      "Est. cost / unit (INR)": 66700.0,
+      "Outcome": "No decision",
+      "Outcome reason": "Project deferred",
+      "Quoted dispatch": "2026-09-29",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1015",
+      "Quote ID": "Q-1015",
+      "Quote date": "2026-09-14",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Frozen Foods",
+      "Quantity": 10.0,
+      "Quote / unit (INR)": 52500.0,
+      "Est. cost / unit (INR)": 44300.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-10-06",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1016",
+      "Quote ID": "Q-1016",
+      "Quote date": "2026-09-17",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Demo customer": "Demo Cold Chain EPC",
+      "Quantity": 8.0,
+      "Quote / unit (INR)": 71000.0,
+      "Est. cost / unit (INR)": 58300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-10-13",
+      "Order ID": "SO-HIST-1016",
+      "Actual dispatch": "2026-10-13",
+      "Actual cost / unit (INR)": 56551.0
+    },
+    {
+      "RFQ ID": "RFQ-1017",
+      "Quote ID": "Q-1017",
+      "Quote date": "2026-09-20",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Demo customer": "Demo Seafood Processor",
+      "Quantity": 9.0,
+      "Quote / unit (INR)": 173900.0,
+      "Est. cost / unit (INR)": 142800.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-10-04",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1018",
+      "Quote ID": "Q-1018",
+      "Quote date": "2026-09-23",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Demo customer": "Demo Process Cooling",
+      "Quantity": 10.0,
+      "Quote / unit (INR)": 252000.0,
+      "Est. cost / unit (INR)": 206300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-10-11",
+      "Order ID": "SO-HIST-1018",
+      "Actual dispatch": "2026-10-09",
+      "Actual cost / unit (INR)": 206300.0
+    },
+    {
+      "RFQ ID": "RFQ-1019",
+      "Quote ID": "Q-1019",
+      "Quote date": "2026-09-26",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Produce Distributor",
+      "Quantity": 20.0,
+      "Quote / unit (INR)": 49500.0,
+      "Est. cost / unit (INR)": 39100.0,
+      "Outcome": "No decision",
+      "Outcome reason": "Project deferred",
+      "Quoted dispatch": "2026-10-18",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1020",
+      "Quote ID": "Q-1020",
+      "Quote date": "2026-09-29",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Demo customer": "Demo Dairy Integrator",
+      "Quantity": 21.0,
+      "Quote / unit (INR)": 84900.0,
+      "Est. cost / unit (INR)": 66700.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Lead time",
+      "Quoted dispatch": "2026-10-25",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1021",
+      "Quote ID": "Q-1021",
+      "Quote date": "2026-10-02",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Frozen Foods",
+      "Quantity": 22.0,
+      "Quote / unit (INR)": 56700.0,
+      "Est. cost / unit (INR)": 44300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-10-16",
+      "Order ID": "SO-HIST-1021",
+      "Actual dispatch": "2026-10-14",
+      "Actual cost / unit (INR)": 42971.0
+    },
+    {
+      "RFQ ID": "RFQ-1022",
+      "Quote ID": "Q-1022",
+      "Quote date": "2026-10-05",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Demo customer": "Demo Cold Chain EPC",
+      "Quantity": 20.0,
+      "Quote / unit (INR)": 70100.0,
+      "Est. cost / unit (INR)": 58300.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Lead time",
+      "Quoted dispatch": "2026-10-23",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1023",
+      "Quote ID": "Q-1023",
+      "Quote date": "2026-10-08",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Demo customer": "Demo Seafood Processor",
+      "Quantity": 21.0,
+      "Quote / unit (INR)": 171800.0,
+      "Est. cost / unit (INR)": 142800.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-10-30",
+      "Order ID": "SO-HIST-1023",
+      "Actual dispatch": "2026-11-02",
+      "Actual cost / unit (INR)": 142800.0
+    },
+    {
+      "RFQ ID": "RFQ-1024",
+      "Quote ID": "Q-1024",
+      "Quote date": "2026-10-11",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Demo customer": "Demo Process Cooling",
+      "Quantity": 22.0,
+      "Quote / unit (INR)": 249000.0,
+      "Est. cost / unit (INR)": 206300.0,
+      "Outcome": "No decision",
+      "Outcome reason": "Project deferred",
+      "Quoted dispatch": "2026-11-06",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1025",
+      "Quote ID": "Q-1025",
+      "Quote date": "2026-10-14",
+      "Part ID": "DEMO-PT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Produce Distributor",
+      "Quantity": 6.0,
+      "Quote / unit (INR)": 48900.0,
+      "Est. cost / unit (INR)": 39100.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-10-28",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1026",
+      "Quote ID": "Q-1026",
+      "Quote date": "2026-10-17",
+      "Part ID": "DEMO-PT-07",
+      "Revision": "A",
+      "Demo customer": "Demo Dairy Integrator",
+      "Quantity": 7.0,
+      "Quote / unit (INR)": 83900.0,
+      "Est. cost / unit (INR)": 66700.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-11-04",
+      "Order ID": "SO-HIST-1026",
+      "Actual dispatch": "2026-11-07",
+      "Actual cost / unit (INR)": 64699.0
+    },
+    {
+      "RFQ ID": "RFQ-1027",
+      "Quote ID": "Q-1027",
+      "Quote date": "2026-10-20",
+      "Part ID": "DEMO-NT-03",
+      "Revision": "A",
+      "Demo customer": "Demo Frozen Foods",
+      "Quantity": 8.0,
+      "Quote / unit (INR)": 56000.0,
+      "Est. cost / unit (INR)": 44300.0,
+      "Outcome": "Lost",
+      "Outcome reason": "Price",
+      "Quoted dispatch": "2026-11-11",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1028",
+      "Quote ID": "Q-1028",
+      "Quote date": "2026-10-23",
+      "Part ID": "DEMO-NT-05",
+      "Revision": "A",
+      "Demo customer": "Demo Cold Chain EPC",
+      "Quantity": 6.0,
+      "Quote / unit (INR)": 75500.0,
+      "Est. cost / unit (INR)": 58300.0,
+      "Outcome": "Won",
+      "Outcome reason": "Accepted",
+      "Quoted dispatch": "2026-11-18",
+      "Order ID": "SO-HIST-1028",
+      "Actual dispatch": "2026-11-18",
+      "Actual cost / unit (INR)": 58300.0
+    },
+    {
+      "RFQ ID": "RFQ-1029",
+      "Quote ID": "Q-1029",
+      "Quote date": "2026-10-26",
+      "Part ID": "DEMO-SH-15",
+      "Revision": "A",
+      "Demo customer": "Demo Seafood Processor",
+      "Quantity": 7.0,
+      "Quote / unit (INR)": 169700.0,
+      "Est. cost / unit (INR)": 142800.0,
+      "Outcome": "Open",
+      "Outcome reason": null,
+      "Quoted dispatch": "2026-11-09",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    },
+    {
+      "RFQ ID": "RFQ-1030",
+      "Quote ID": "Q-1030",
+      "Quote date": "2026-11-18",
+      "Part ID": "DEMO-SH-25",
+      "Revision": "A",
+      "Demo customer": "Demo Process Cooling",
+      "Quantity": 8.0,
+      "Quote / unit (INR)": 246000.0,
+      "Est. cost / unit (INR)": 206300.0,
+      "Outcome": "Open",
+      "Outcome reason": null,
+      "Quoted dispatch": "2026-12-06",
+      "Order ID": null,
+      "Actual dispatch": null,
+      "Actual cost / unit (INR)": null
+    }
+  ],
+  "asOf": "2026-11-18",
+  "version": "3bab42249656"
+}

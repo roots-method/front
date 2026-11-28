@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+  <title id="title">One costly workflow is enough to start.</title>
+  <desc id="desc">An Arka LinkedIn card about beginning transformation with one measurable workflow.</desc>
+  <defs>
+    <linearGradient id="arch-04" x1="7" y1="94" x2="104" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B94B31"/>
+      <stop offset=".58" stop-color="#C85C3C"/>
+      <stop offset="1" stop-color="#D87350"/>
+    </linearGradient>
+    <linearGradient id="flow-04" x1="35" y1="68" x2="104" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D88A35"/>
+      <stop offset="1" stop-color="#E2A84A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1350" fill="#F6F3ED"/>
+  <rect x="0" y="0" width="28" height="1350" fill="#C85C3C"/>
+  <path d="M72 176H1008" stroke="#D8D4CC" stroke-width="2"/>
+
+  <g transform="translate(72 52) scale(.72)" aria-label="Arka mark">
+    <path fill="url(#arch-04)" d="M7 94C25 61 46 18 60 8c8-6 15-5 21 2 9 10 18 34 23 54-11-17-31-42-42-42C51 22 28 67 7 94Z"/>
+    <path fill="url(#flow-04)" d="M35 68c16-18 35-29 53-24 8 2 14 8 16 20 1 7-2 12-7 14-5 1-9-2-14-8-12-16-27-18-48-2Z"/>
+  </g>
+  <text x="1008" y="103" text-anchor="end" fill="#14231F" font-family="Nunito Sans, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">START SMALL / 04</text>
+
+  <text x="72" y="312" fill="#14231F" font-family="Newsreader 60pt, Newsreader, Georgia, serif" font-size="112" font-weight="500" letter-spacing="-5">
+    <tspan x="72" dy="0">One costly</tspan>
+    <tspan x="72" dy="112">workflow is</tspan>
+    <tspan x="72" dy="112">enough to start.</tspan>
+  </text>
+
+  <text x="72" y="744" fill="#42504B" font-family="Nunito Sans, Arial, sans-serif" font-size="44" font-weight="400">Map it. Measure it. Improve it.</text>
+
+  <g transform="translate(72 860)">
+    <rect width="936" height="210" fill="#14231F"/>
+    <text x="42" y="66" fill="#C8D2CC" font-family="Nunito Sans, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2">THEN</text>
+    <text x="42" y="145" fill="#F8F5EF" font-family="Newsreader 60pt, Georgia, serif" font-size="66" font-weight="500">Scale what works.</text>
+    <path d="M810 105H876M856 85L876 105 856 125" fill="none" stroke="#C85C3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="72" y="1283" fill="#14231F" font-family="Nunito Sans, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="2">ARKA</text>
+  <text x="1008" y="1283" text-anchor="end" fill="#42504B" font-family="Nunito Sans, Arial, sans-serif" font-size="25" font-weight="500">arkaflow.co</text>
+</svg>

@@ -39,7 +39,7 @@ body:not(:has(.platform-app)) {
   --grid-opacity: .2;
   background: var(--warm-canvas);
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 400;
 }
 
@@ -53,17 +53,18 @@ body:not(:has(.platform-app)) h3,
 body:not(:has(.platform-app)) h4,
 body:not(:has(.platform-app)) h5,
 body:not(:has(.platform-app)) h6 {
-  font-family: var(--font-newsreader), Newsreader, Georgia, serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
-  letter-spacing: -.025em;
-}
-
-body:not(:has(.platform-app)) h1 {
-  letter-spacing: 0;
 }
 
 body:not(:has(.platform-app)) :is(p, li, dd, input, textarea, select, button) {
   font-weight: 400;
+}
+
+/* Public actions share one approachable radius. CPQ keeps its own product UI. */
+body:not(:has(.platform-app))
+  :is(button, .btn, [role="button"], .nav__link--cta, .site-footer__inquiry, .site-footer__social-link, a[class*="__button"], .about-editorial__closing a:first-child) {
+  border-radius: 999px !important;
 }
 
 /* Shared chrome */
@@ -71,7 +72,7 @@ html body:not(:has(.platform-app)) .site-shell .nav {
   border-color: var(--warm-line);
   background: color-mix(in srgb, var(--warm-canvas) 94%, transparent);
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
 }
@@ -89,17 +90,17 @@ html body:not(:has(.platform-app)) .site-shell .brand__mark {
 
 html body:not(:has(.platform-app)) .site-shell .brand__name {
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-size: 1.35rem;
   font-weight: 600;
-  letter-spacing: -.035em;
+
 }
 
 html body:not(:has(.platform-app)) .site-shell .nav__link,
 html body:not(:has(.platform-app)) .site-shell .nav__link:hover,
 html body:not(:has(.platform-app)) .site-shell .nav__link:focus-visible {
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
 }
 
@@ -110,7 +111,7 @@ html body:not(:has(.platform-app)) .site-shell .nav__link::after {
 html body:not(:has(.platform-app)) .site-shell .nav__tools .btn--nav {
   background: var(--warm-night);
   color: var(--warm-light);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
 }
 
@@ -167,24 +168,24 @@ body:has(.contact-editorial) {
 :is(.home-editorial, .software-editorial, .products-editorial, .about-editorial, .contact-editorial) {
   background: var(--warm-canvas);
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 :is(.home-editorial, .software-editorial, .products-editorial, .about-editorial, .contact-editorial)
   :is(h1, h2, h3) {
-  font-family: var(--font-newsreader), Newsreader, Georgia, serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
-  letter-spacing: -.045em;
+
 }
 
 :is(.home-editorial, .software-editorial, .products-editorial, .about-editorial, .contact-editorial)
   :is(p, a, li, span, label, input, textarea, button) {
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 :is(.home-editorial__eyebrow, .software-editorial__eyebrow, .products-editorial__eyebrow, .about-editorial__eyebrow, .contact-editorial__eyebrow) {
   color: var(--warm-accent-strong);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
 }
 
@@ -289,14 +290,14 @@ body:not(:has(.platform-app)) .software-editorial__closing .software-editorial__
 :is(.case-notes, .case-notes-detail) {
   background: var(--warm-canvas);
   color: var(--warm-ink);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 :is(.case-notes, .case-notes-detail) :is(h1, h2, h3) {
   color: var(--warm-ink);
-  font-family: var(--font-newsreader), Newsreader, Georgia, serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
-  letter-spacing: -.035em;
+
 }
 
 .case-notes__featured,
@@ -323,7 +324,7 @@ body:not(:has(.platform-app)) .software-editorial__closing .software-editorial__
 .case-notes-detail .case-article__section h2,
 .case-notes-detail .cs-stat__value {
   color: var(--warm-ink);
-  font-family: var(--font-newsreader), Newsreader, Georgia, serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 500;
 }
 
@@ -362,7 +363,7 @@ body:not(:has(.platform-app)) .cookie-banner {
   border-color: var(--warm-sage);
   background: var(--warm-night);
   color: var(--warm-light);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 body:not(:has(.platform-app)) :is(.cookie-banner__eyebrow, .cookie-banner__policy) {
@@ -377,13 +378,13 @@ body:not(:has(.platform-app)) .cookie-banner__accept {
   border-color: var(--warm-sage) !important;
   background: var(--warm-sage) !important;
   color: var(--warm-ink) !important;
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 body:not(:has(.platform-app)) .cookie-banner__decline {
   border-color: var(--warm-sage);
   color: var(--warm-light);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 body:not(:has(.platform-app)) .privacy-modal__panel,
@@ -406,7 +407,7 @@ body:not(:has(.platform-app)) .privacy-modal__close {
 html body:not(:has(.platform-app)) .site-shell .site-footer {
   background: var(--warm-night);
   color: var(--warm-light);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
 html body:not(:has(.platform-app)) .site-shell .site-footer__logo {
@@ -418,7 +419,7 @@ html body:not(:has(.platform-app)) .site-shell .site-footer__logo {
 html body:not(:has(.platform-app)) .site-shell .site-footer__mark,
 html body:not(:has(.platform-app)) .site-shell .site-footer__brand-link {
   color: var(--warm-light);
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 600;
 }
 
@@ -427,7 +428,7 @@ html body:not(:has(.platform-app)) .site-shell :is(.site-footer__tagline, .site-
 }
 
 html body:not(:has(.platform-app)) .site-shell :is(.site-footer__heading, .site-footer__menu-link, .site-footer__list) {
-  font-family: var(--font-nunito-sans), "Nunito Sans", sans-serif;
+  font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
   font-weight: 400;
 }
 

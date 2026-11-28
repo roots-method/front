@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+  <title id="title">AI should earn its place.</title>
+  <desc id="desc">An Arka LinkedIn card about choosing practical AI for ambiguous work.</desc>
+  <defs>
+    <linearGradient id="arch-02" x1="7" y1="94" x2="104" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D87350"/>
+      <stop offset="1" stop-color="#C85C3C"/>
+    </linearGradient>
+    <linearGradient id="flow-02" x1="35" y1="68" x2="104" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2A84A"/>
+      <stop offset="1" stop-color="#F0B45B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1350" fill="#10201C"/>
+  <path d="M72 176H1008" stroke="#40504A" stroke-width="2"/>
+
+  <g transform="translate(72 52) scale(.72)" aria-label="Arka mark">
+    <path fill="url(#arch-02)" d="M7 94C25 61 46 18 60 8c8-6 15-5 21 2 9 10 18 34 23 54-11-17-31-42-42-42C51 22 28 67 7 94Z"/>
+    <path fill="url(#flow-02)" d="M35 68c16-18 35-29 53-24 8 2 14 8 16 20 1 7-2 12-7 14-5 1-9-2-14-8-12-16-27-18-48-2Z"/>
+  </g>
+  <text x="1008" y="103" text-anchor="end" fill="#F8F5EF" font-family="Nunito Sans, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">PRACTICAL AI / 02</text>
+
+  <text x="72" y="340" fill="#F8F5EF" font-family="Newsreader 60pt, Newsreader, Georgia, serif" font-size="126" font-weight="500" letter-spacing="-5.5">
+    <tspan x="72" dy="0">AI should</tspan>
+    <tspan x="72" dy="126">earn its place.</tspan>
+  </text>
+
+  <text x="72" y="675" fill="#C8D2CC" font-family="Nunito Sans, Arial, sans-serif" font-size="43" font-weight="400">
+    <tspan x="72" dy="0">Use it when judgment, context, or messy</tspan>
+    <tspan x="72" dy="59">information makes rules fall short.</tspan>
+  </text>
+
+  <g transform="translate(72 880)">
+    <rect width="936" height="148" rx="2" fill="none" stroke="#60716A" stroke-width="2"/>
+    <rect width="350" height="148" fill="#C8D2CC"/>
+    <text x="32" y="58" fill="#14231F" font-family="Nunito Sans, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">PREDICTABLE WORK</text>
+    <text x="32" y="108" fill="#14231F" font-family="Newsreader 60pt, Newsreader, Georgia, serif" font-size="43" font-weight="500">Use rules</text>
+    <text x="398" y="58" fill="#F8F5EF" font-family="Nunito Sans, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">AMBIGUOUS WORK</text>
+    <text x="398" y="108" fill="#F8F5EF" font-family="Newsreader 60pt, Newsreader, Georgia, serif" font-size="43" font-weight="500">Consider AI</text>
+    <circle cx="883" cy="74" r="22" fill="#C85C3C"/>
+  </g>
+
+  <text x="72" y="1283" fill="#F8F5EF" font-family="Nunito Sans, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="2">ARKA</text>
+  <text x="1008" y="1283" text-anchor="end" fill="#C8D2CC" font-family="Nunito Sans, Arial, sans-serif" font-size="25" font-weight="500">arkaflow.co</text>
+</svg>

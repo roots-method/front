@@ -35,7 +35,7 @@
   color: #a7bbc0;
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+
   text-transform: uppercase;
 }
 .cookie-banner__text {
@@ -74,7 +74,7 @@
   font-family: var(--font-urbanist), sans-serif;
   font-size: 0.74rem !important;
   font-weight: 700;
-  letter-spacing: 0.04em;
+
   text-transform: uppercase;
 }
 .cookie-banner__accept:hover,
@@ -90,7 +90,7 @@
   background: transparent;
   color: #f1f1f1;
   font: 700 0.74rem var(--font-urbanist), sans-serif;
-  letter-spacing: 0.04em;
+
   text-transform: uppercase;
   cursor: pointer;
 }
