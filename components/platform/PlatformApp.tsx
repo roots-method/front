@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useFieldArray, useForm } from "react-hook-form";
 import { Button, Dialog, Heading, Input, Label, Modal, ModalOverlay, TextArea, TextField } from "react-aria-components";
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import PlatformSettings, { initialSettings, settingsKey, type DemoSettings } from "./PlatformSettings";
 import { z } from "zod";
 import { calculateLine, calculateQuote } from "@/lib/platform/pricing";
 import { approcoolData, approcoolSeed, approcoolStorageKey, snapshotWeek } from "@/lib/platform/approcool";
@@ -14,9 +15,9 @@ import type { Inquiry, InquirySource, InquiryStatus, OrderStatus, PlatformState,
 import { acceptQuote, addQuote, convertQuoteToOrder, sendQuote, updateInquiryStatus } from "@/lib/platform/workflow";
 
 const STORAGE_KEY = approcoolStorageKey;
-const views = ["overview", "inquiries", "quotes", "orders", "revenue", "reports"] as const;
+const views = ["overview", "inquiries", "quotes", "orders", "revenue", "reports", "settings"] as const;
 type View = (typeof views)[number];
-const navLabels: Record<View, string> = { overview: "Overview", inquiries: "Inquiries", quotes: "Quotes", orders: "Orders", revenue: "Revenue", reports: "Reports" };
+const navLabels: Record<View, string> = { overview: "Overview", inquiries: "Inquiries", quotes: "Quotes", orders: "Orders", revenue: "Revenue", reports: "Reports", settings: "Settings" };
 const money = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 });
 const compactMoney = (value: number) => value >= 10000000 ? `₹${(value / 10000000).toFixed(1)} Cr` : value >= 100000 ? `₹${(value / 100000).toFixed(1)} L` : money.format(value);
 const formatDate = (value: string) => value ? new Intl.DateTimeFormat("en-IN", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(value)) : "—";
@@ -40,6 +41,7 @@ type EmailForm = z.infer<typeof emailSchema>;
 
 function PlatformIcon({ name, size = 20 }: { name: View | "search" | "bell" | "reset" | "menu"; size?: number }) {
   const paths: Record<string, React.ReactNode> = {
+    settings: <><circle cx="12" cy="12" r="3"/><path d="M9 3h6l1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1z"/></>,
     overview: <><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></>,
     inquiries: <><path d="M4 5h16v12H7l-3 3V5Z"/><path d="m5 7 7 5 7-5"/></>,
     quotes: <><path d="M6 3h9l3 3v15H6z"/><path d="M14 3v4h4M9 11h6M9 15h4"/></>,
@@ -68,6 +70,11 @@ export default function PlatformApp() {
   const requestedView = params.get("view") as View | null;
   const activeView: View = requestedView && views.includes(requestedView) ? requestedView : "overview";
   const [state, setState] = useState<PlatformState>(approcoolSeed);
+  const [settings, setSettings] = useState<DemoSettings>(initialSettings);
+  const saveSettings = (value: DemoSettings) => {
+    try { localStorage.setItem(settingsKey,JSON.stringify(value)); setSettings(value); return true; }
+    catch { return false; }
+  };
   const [hydrated, setHydrated] = useState(false);
   const [mobileNav, setMobileNav] = useState(false);
   const [selectedInquiry, setSelectedInquiry] = useState<Inquiry | null>(null);
@@ -77,6 +84,15 @@ export default function PlatformApp() {
 
   useEffect(() => {
     try { const saved = localStorage.getItem(STORAGE_KEY); if (saved) setState(JSON.parse(saved)); } catch { /* use seed data */ }
+    try {
+      const stored = JSON.parse(localStorage.getItem(settingsKey) || "null");
+      if (stored && typeof stored.company === "string" && typeof stored.plant === "string" &&
+          typeof stored.name === "string" && typeof stored.email === "string" && typeof stored.role === "string" &&
+          typeof stored.calendar === "string" && stored.policy &&
+          Object.keys(initialSettings.policy).every(key => typeof stored.policy[key] === "number" && Number.isFinite(stored.policy[key]))) {
+        setSettings({...initialSettings,...stored});
+      }
+    } catch { /* use initial settings */ }
     setHydrated(true);
   }, []);
   useEffect(() => { if (hydrated) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { /* storage unavailable */ } } }, [state, hydrated]);
@@ -98,8 +114,8 @@ export default function PlatformApp() {
     <div className="platform-app">
       <aside className={`platform-sidebar${mobileNav ? " is-open" : ""}`} aria-label="Platform navigation">
         <div className="platform-brand" aria-label="Manufacturing CPQ and Sales Operations Platform"><img src="/assets/arka-logo-mark.png" alt="Arka"/><span><b>Manufacturing CPQ</b><small>and Sales Operations Platform</small></span></div>
-        <nav>{views.map((view) => <button key={view} className={activeView === view ? "is-active" : ""} onClick={() => navigate(view)}><span><PlatformIcon name={view}/></span>{navLabels[view]}{view === "inquiries" && <em>{state.inquiries.filter((item) => item.status === "New").length}</em>}</button>)}</nav>
-        <div className="platform-sidebar__foot"><button onClick={reset} aria-label="Reset Approcool demo" title="Reset Approcool demo"><PlatformIcon name="reset" size={18}/> <span>Reset Approcool demo</span></button><div className="platform-profile"><span>SR</span><p><b>Shreya Rao</b><small>Sales coordinator</small></p></div></div>
+        <nav>{views.filter(view => view !== "settings").map((view) => <button key={view} className={activeView === view ? "is-active" : ""} onClick={() => navigate(view)}><span><PlatformIcon name={view}/></span>{navLabels[view]}{view === "inquiries" && <em>{state.inquiries.filter((item) => item.status === "New").length}</em>}</button>)}</nav>
+        <div className="platform-sidebar__foot"><button className={activeView==="settings"?"is-active":""} aria-label="Settings" title="Settings" onClick={()=>navigate("settings")}><PlatformIcon name="settings"/><span>Settings</span></button><button onClick={reset} aria-label="Reset Approcool demo" title="Reset Approcool demo"><PlatformIcon name="reset" size={18}/> <span>Reset Approcool demo</span></button><div className="platform-profile"><span>{settings.name.split(" ").map(word=>word[0]).join("").slice(0,2)}</span><p><b>{settings.name}</b><small>{settings.role}</small></p></div></div>
       </aside>
       <div className="platform-main">
         <header className="platform-header">
@@ -116,10 +132,11 @@ export default function PlatformApp() {
           {activeView === "orders" && <Orders state={state} setState={setState} />}
           {activeView === "revenue" && <Revenue state={state} revenueTotal={revenueTotal} />}
           {activeView === "reports" && <Reports state={state} />}
+          {activeView === "settings" && <PlatformSettings settings={settings} onSave={saveSettings}/>}
         </main>
       </div>
       {selectedInquiry && <InquiryModal inquiry={selectedInquiry} onClose={() => setSelectedInquiry(null)} onCreate={selectedInquiry.status === "Won" || selectedInquiry.status === "Lost" ? undefined : () => { setBuilderInquiry(selectedInquiry); setSelectedInquiry(null); }} />}
-      {builderInquiry && <ApprocoolQuoteBuilder inquiry={builderInquiry} state={state} onClose={() => setBuilderInquiry(null)} onSave={(quote) => { setState((current) => addQuote(current, quote)); setBuilderInquiry(null); navigate("quotes"); }} />}
+      {builderInquiry && <ApprocoolQuoteBuilder inquiry={builderInquiry} state={state} initialPolicy={settings.policy} onClose={() => setBuilderInquiry(null)} onSave={(quote) => { setState((current) => addQuote(current, quote)); setBuilderInquiry(null); navigate("quotes"); }} />}
       {previewQuote && <QuotePreview quote={previewQuote} capacities={state.capacities} onClose={() => setPreviewQuote(null)} onSend={() => { setSendQuoteTarget(previewQuote); setPreviewQuote(null); }} />}
       {sendQuoteTarget && <SendQuoteModal quote={sendQuoteTarget} onClose={() => setSendQuoteTarget(null)} onSend={(form) => { setState((current) => sendQuote(current, sendQuoteTarget.id, form.recipient, form.subject, form.message)); setSendQuoteTarget(null); }} />}
     </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Button, Dialog, Heading, Modal, ModalOverlay } from "react-aria-components";
-import { defaultPolicy, estimateInquiry } from "@/lib/platform/estimate";
+import { defaultPolicy, estimateInquiry, type PricingPolicy } from "@/lib/platform/estimate";
 import type { Inquiry, PlatformState, Quote } from "@/lib/platform/types";
 
 const money = (n: number) => new Intl.NumberFormat("en-IN", {style:"currency",currency:"INR",maximumFractionDigits:2}).format(n);
@@ -22,11 +22,11 @@ export function FormulaGuide() {
   </section>;
 }
 
-export default function ApprocoolQuoteBuilder({inquiry,state,onClose,onSave}:{
-  inquiry: Inquiry; state: PlatformState; onClose:()=>void; onSave:(q:Quote)=>void;
+export default function ApprocoolQuoteBuilder({inquiry,state,onClose,onSave,initialPolicy=defaultPolicy}:{
+  inquiry: Inquiry; state: PlatformState; onClose:()=>void; onSave:(q:Quote)=>void; initialPolicy?:PricingPolicy;
 }) {
   const [quantity,setQuantity] = useState(inquiry.quantity);
-  const [policy,setPolicy] = useState(defaultPolicy);
+  const [policy,setPolicy] = useState(initialPolicy);
   const [override,setOverride] = useState("");
   const [recipient,setRecipient] = useState(inquiry.email);
   const [error,setError] = useState("");
