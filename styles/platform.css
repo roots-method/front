@@ -762,3 +762,25 @@ body:has(.platform-app) { background:#f6f3ed; color:#14231f; }
   font-style: normal;
   font-display: swap;
 }
+.platform-settings__intro { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; }
+.platform-settings h2 { font-size:1.6rem; font-weight:500; margin:0 0 .5rem; }
+.platform-settings__intro > span,.platform-settings__card header > span { padding:.4rem .65rem; background:#e8eee9; border-radius:2rem; font-size:.8rem; white-space:nowrap; }
+.platform-settings__nav { display:flex; gap:.5rem; overflow-x:auto; padding-bottom:.75rem; margin-bottom:1.25rem; }
+.platform-settings__nav button { padding:.75rem 1rem; white-space:nowrap; border:1px solid #d8d4cc; border-radius:.6rem; background:#fff; color:#14231f; }
+.platform-settings__nav button[aria-current] { background:#14231f; color:#f8f5ef; border-color:#14231f; }
+.platform-settings__notice { padding:1rem; margin-bottom:1rem; border:1px solid #d8d4cc; border-radius:.6rem; background:#f6f3ed; line-height:1.6; }
+.platform-settings__cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr)); gap:1.25rem; margin-bottom:1.5rem; }
+.platform-settings__card,.platform-settings__form { padding:clamp(1rem,2vw,1.75rem); border:1px solid #d8d4cc; border-radius:1rem; background:#fff; }
+.platform-settings__card header { display:flex; flex-wrap:wrap; gap:.75rem; justify-content:space-between; align-items:start; }
+.platform-settings__card header p { margin:0 0 .5rem; font-size:.85rem; color:#56635b; }
+.platform-settings__card h3,.platform-settings__form h3 { font-size:1.25rem; font-weight:500; margin:0 0 1rem; }
+.platform-settings__card dl > div { padding:.75rem 0; border-bottom:1px solid #eeeae3; }
+.platform-settings__card dt { color:#56635b; font-size:.85rem; }
+.platform-settings__card dd { margin:.35rem 0 0; line-height:1.6; }
+.platform-settings__card button { margin-top:1rem; }
+.platform-settings__form label { display:flex; flex-direction:column; gap:.5rem; }
+.platform-settings__form :is(input,select) { width:100%; min-height:2.8rem; padding:.65rem .8rem; border:1px solid #c8d2cc; border-radius:.5rem; background:#fff; color:#14231f; }
+.platform-settings__form input[readonly] { background:#f6f3ed; }
+.platform-settings__form p { line-height:1.6; margin-block:1.25rem; }
+.platform-sidebar__foot > button.is-active { background:#14231f; color:#f8f5ef; }
+.platform-settings button:focus-visible,.platform-settings input:focus-visible,.platform-settings select:focus-visible { outline:2px solid #c85c3c; outline-offset:3px; }
