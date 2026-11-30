@@ -108,6 +108,7 @@ export default function PlatformApp() {
           <div className="platform-header__actions"><button aria-label="Search"><PlatformIcon name="search"/></button><button aria-label="Notifications" className="has-alert"><PlatformIcon name="bell"/></button><span>Approcool demo · {formatDate(approcoolData.asOf)}</span></div>
         </header>
         <main className="platform-content">
+          <a href="/cpq/platform/architecture" className="platform-link" style={{display:"inline-block",marginBottom:"1rem"}}>Explore platform architecture ↗</a>
           {activeView === "overview" && <FormulaGuide/>}
           {activeView === "overview" && <Overview state={state} revenueTotal={revenueTotal} quotePipeline={quotePipeline} onNavigate={navigate} />}
           {activeView === "inquiries" && <Inquiries state={state} setState={setState} onOpen={setSelectedInquiry} onCreateQuote={setBuilderInquiry} />}

@@ -9,14 +9,16 @@ const money = (n: number) => new Intl.NumberFormat("en-IN", {style:"currency",cu
 const hours = (n: number) => n.toFixed(2);
 
 export function FormulaGuide() {
-  return <section className="platform-panel" style={{padding:"1.5rem",marginBottom:"1.5rem"}}>
-    <h2 style={{fontSize:"1.5rem",fontWeight:700}}>How the quote is calculated</h2>
-    <p style={{fontSize:"1.15rem",fontWeight:700}}>RFQ → BOM and routing → Cost and stock → Weekly capacity → Price and dispatch estimate</p>
-    <p style={{fontSize:"1.1rem",fontWeight:700}}>Operation hours = Setup per batch + Quantity × Run per unit</p>
-    <p style={{fontSize:"1.1rem",fontWeight:700}}>Unit cost = (BOM cost + Σ Operation hours × Shop rate) ÷ Quantity</p>
-    <p style={{fontSize:"1.1rem",fontWeight:700}}>Price floor = Unit cost ÷ (1 − Minimum margin)</p>
-    <p style={{fontSize:"1.1rem",fontWeight:700}}>Offer = max(Floor, min(Capacity-adjusted price, Market ceiling))</p>
-    <p>Demo assumptions use one batch, full-batch transfers in the following week, and the workbook snapshot date. A missing completion within the capacity horizon is shown explicitly. Shop rates represent assumed production costs.</p>
+  return <section className="platform-panel platform-formula-guide">
+    <h2>How the quote is calculated</h2>
+    <p className="platform-formula-guide__flow">RFQ → BOM and routing → Cost and stock → Weekly capacity → Price and dispatch estimate</p>
+    <div className="platform-formula-guide__equations">
+      <p>Operation hours = Setup per batch + Quantity × Run per unit</p>
+      <p>Unit cost = (BOM cost + Σ Operation hours × Shop rate) ÷ Quantity</p>
+      <p>Price floor = Unit cost ÷ (1 − Minimum margin)</p>
+      <p>Offer = max(Floor, min(Capacity-adjusted price, Market ceiling))</p>
+    </div>
+    <p className="platform-formula-guide__note">Demo assumptions use one batch, full-batch transfers in the following week, and the workbook snapshot date. A missing completion within the capacity horizon is shown explicitly. Shop rates represent assumed production costs.</p>
   </section>;
 }
 
