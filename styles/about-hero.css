@@ -43,8 +43,7 @@
 
 /* The drawings arrive by fetch (svg-inline.js). Hold the row open until they
    land, then get out of the way — .is-loaded is added on injection. */
-.about-art:not(.is-loaded),
-.flow-art:not(.is-loaded) {
+.about-art:not(.is-loaded) {
   min-height: clamp(200px, 24vw, 340px);
 }
 

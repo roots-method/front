@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Albert_Sans, Lato } from "next/font/google";
+import { Albert_Sans, Inter } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PrivacyModal from "@/components/PrivacyModal";
@@ -10,7 +10,7 @@ import "@/styles/index.css";
 import "@/styles/case-ledger.css";
 import "@/styles/warm-intelligence.css";
 
-// Albert Sans is the public website type system. Lato remains scoped to CPQ.
+// Albert Sans is the public website type system. Inter is scoped to CPQ.
 const albertSans = Albert_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -18,10 +18,10 @@ const albertSans = Albert_Sans({
   display: "swap",
 });
 
-const lato = Lato({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "700", "900"],
-  variable: "--font-lato",
+  weight: ["400", "500", "600", "700", "900"],
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -86,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     // this element before React hydrates, and that difference is intended.
     <html
       lang="en"
-      className={`${albertSans.variable} ${lato.variable}`}
+      className={`${albertSans.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
       <head>

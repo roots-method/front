@@ -143,9 +143,7 @@
 
 /* ── Hero cell grid ──────────────────────────────────────────────────────
    The home hero's background: a field of squares that dim and brighten, with
-   a highlight sweeping across. Replaces the node network on index.html;
-   hero-nodes.svg and its rules above are kept because nothing else supplies
-   that look if we want it back.
+   a highlight sweeping across. This is the legacy cell-grid treatment.
 
    Same container treatment as .hero-nodes, and for the same reasons: it
    paints with --accent through currentColor, and the radial mask clears the

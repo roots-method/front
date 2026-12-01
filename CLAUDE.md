@@ -211,151 +211,15 @@ Retired and unreferenced, left on disk: the cobalt asterisk
 `new-logo-whitebg.png`, `light-logo-bg.png`) and `arka-wordmark.svg`, the
 striped lowercase wordmark.
 
-### Home page and the Software page
+### Home, Software, and Products
 
-`app/page.tsx` is the umbrella: hero, the three solution pillars, Industries
-served, testimonials, Trusted by, CTA.
+The home page uses `ConnectedGlobe` for its animated hero. Its static fallback
+is `public/assets/arka-orbit-globe-static.svg`. The Software hero uses an
+HTML/CSS diagram to show tools feeding a shared operations workspace.
 
-The hero is one centred column (`.hero--centered`) over `.hero-cells`
-(`assets/art/hero-cubes.svg`), a field of squares behind it at 0.6 opacity —
-cells dim and brighten on staggered cycles, and a highlight sweeps across. It
-is masked with a radial gradient so it fades out behind the copy; the artwork
-*also* leaves the middle empty, because the mask alone still lets faint edges
-sit under the headline.
-
-Three things in that file are load-bearing:
-
-- **`stroke-opacity` is set on the parent group, never on the rects.** It is an
-  inherited property, which is what lets the shine layer be a `<use>` of the
-  same geometry at a brighter value rather than a second copy of 257 rects.
-  Setting it per-rect makes the `<use>` unable to override it and doubles the
-  DOM to fix.
-- **The sweep is SMIL (`<animate>` on a gradient), not a CSS mask.** CSS
-  masking of an SVG `<g>` is uneven across browsers, and when it fails the
-  shine layer renders at full strength permanently rather than degrading
-  quietly. The cost is that `prefers-reduced-motion` cannot pause it, so the
-  reduced-motion rule hides the layer instead.
-- **No double hyphen in that file's comment**, the same trap as the logo: it is
-  illegal inside an XML comment and silently breaks the file. Writing a token
-  name with its leading dashes is exactly how that happened once.
-
-`assets/art/hero-nodes.svg` and its `.hero-nodes*` rules are kept but no longer
-referenced — it was the hero until the cell grid replaced it, and nothing else
-supplies that look if it is wanted back.
-
-Its headline runs the braced word through a typewriter loop
-(`components/TypeCycle.tsx`). Two details there
-are deliberate and easy to undo by accident:
-
-- **The typed word's width is reserved, and measured rather than set in `ch`.**
-  Centred text would slide sideways on every keystroke without a fixed width,
-  and a `ch` is the width of `0` — wider than lowercase in most faces, which
-  leaves a permanent gap before the closing brace. It measures after
-  `document.fonts.ready` (the fallback face has different metrics) and re-measures
-  on resize (the headline is `clamp()`-sized).
-- **Backspacing stops at the prefix the next word shares.** `defacto` rewinds to
-  `defa` and types forward into `default`, so the braces never sit empty.
-- **The animated span is `aria-hidden`**, with a `.sr-only` sibling carrying the
-  word. Without it a screen reader re-reads the headline on every keystroke.
-
-The pillars (`.solution-pillars` / `.pillar`) are **static markup**, and since the mega-menu was removed they are the only
-place that copy lives. The nav labels in `SITE_MENU_ITEMS` need to keep agreeing
-with them; nothing enforces it.
-
-`app/software/page.tsx` holds what used to be the rest of the home page — The Problems,
-How We Work, the four-stage process, Why Arka, Built on, CTA — under its own
-two-column hero carrying the illustration that used to sit on home. Those sections live in exactly one place now; do not copy
-them back onto the home page.
-
-### Decorative SVG art
-
-The three big drawings — the home hero's cell grid, the About orbits, the Our
-Flow fan — live in `public/assets/art/*.svg` and are inlined by the
-`<InlineSvg>` server component, which reads the file and writes its markup into
-the page.
-
-**They are inlined, not `<img src>`, and that is not incidental.** Each one
-paints with `currentColor` so it picks up `--accent` from the page, and each is
-animated by rules in `styles/` (`.hero-nodes__pulse`, `.flow-art__line`,
-`.about-art__orbit`…). Inside an `<img>`, `currentColor` resolves against the
-SVG's own root and comes out black, and a stylesheet cannot reach into a
-referenced document, so none of the animations would run. Swapping to `<img>`
-silently breaks both.
-
-The old build fetched these in the browser (`svg-inline.js`). Reading them on
-the server removes that request waterfall and puts the art in the HTML, so it
-survives with JS off. `InlineSvg` adds `.is-loaded` itself; the
-`.about-art:not(.is-loaded)` height reservation therefore never applies in
-practice, but it is harmless and left in place. Do not constrain the loaded
-wrapper with `aspect-ratio`/`max-height` — that clips the art.
-
-Small repeated icons stay out of this. The FAQ chevrons and the nav chevron are
-CSS masks over `assets/icons-ai-ibm/chevron--right.svg`, rotated per state,
-which costs no extra request.
-
-### The Products page
-
-`app/products/page.tsx` is the Arka ONE page. Its hero is two columns: the headline
-names the three Cs and `.threec` lists them under it, with
-`assets/art/products-grid.svg` beside it.
-
-`.threec` deliberately does **not** use `TypeCycle`. Typing through words
-this long left the headline showing a mid-word fragment most of the time, and
-one loop ran about 11 seconds. All three words now stay readable and the only
-motion is the accent walking between them — no reflow, nothing incomplete. The
-stagger uses `:nth-of-type(3)` / `(5)` because the separators are spans too.
-
-That drawing is the one place the cobalt/ochre system does not hold. It is drawn
-from a supplied reference in a **violet** family, kept in `--viz-*` variables so
-it still flips with the theme (violet is unreadable on ink at full saturation).
-Those variables exist only for this drawing — do not reach for them elsewhere or
-the site gains a third accent by accident.
-
-Two traps inside that SVG:
-
-- Each diamond is **two nested groups**: the inner one carries `translate()` and
-  `rotate(45)` as an attribute, the outer one is what CSS animates. A CSS
-  `transform` on the same element replaces the attribute, collapsing every
-  diamond onto the origin, unrotated.
-- The ring nodes alternate with their centre dots, so the stagger uses
-  `:nth-child(3)` / `(5)`. `:nth-of-type` counts every `circle` in the group,
-  dots included, and matches nothing.
-
-`TypeCycle` reserves the field width by default, which is right for the home
-hero (centred, with a closing brace after the word). Where the caret would be the
-last thing on a line, that reservation strands it to the right of the text —
-pass `reserve={false}` there. Only the home page uses it now.
-
-Its `words` prop must come from module scope, not an inline array literal: a
-fresh array each render is a new effect dependency, and the typing restarts.
-
-Two more things on the page are worth knowing:
-
-- The three product blocks reuse `.solution-pillars` / `.pillar` from the home
-  page, so the site states its "three things" one way everywhere. The third has
-  no destination yet and is a plain `div` rather than an `<a>`, carrying
-  `.pillar--soon` and a `.pillar__badge`.
-- "How we work" uses `.process-split`, the sticky split-scroll: the steps column
-  scrolls while the right half is a full-height screen pinned to the viewport,
-  and `components/ProcessSplit.tsx` swaps the panel to match the step in view.
-  Steps and panels are paired **by array index**, so the old
-  `data-step="N"` / `data-panel="N"` drift is no longer possible — but the two
-  arrays still have to be the same length and in the same order. Below 860px there is nothing to be sticky against, so CSS shows every
-  panel in order after the steps instead of one that would swap off-screen.
-
-  Three details there are load-bearing:
-
-  - **The screen bleeds to the browser edge** with a negative `margin-right` of
-    `--bleed`, computed from `--maxw` and `--shell-gutter`. That variable exists
-    so `.site-shell` and this calculation cannot drift apart; change the gutter
-    in one place only.
-  - **`.process-split` uses `overflow-x: clip`, never `hidden`.** `hidden` would
-    make it a scroll container and the sticky child would stop sticking. `clip`
-    also allows `overflow-y` to stay visible, which `hidden` does not.
-  - **Each step is `min-height: 78vh`.** The pinned screen needs scroll runway;
-    with short copy and no minimum, all three stages fly past in one flick.
-
-Only `/products` uses it.
+The Products hero links to the Manufacturing CPQ demo and to the deployment
+details on the same page. The Our Flow page opens with a text hero above the
+four engagement stages. Keep those stage names in sync with Software.
 
 Headline emphasis: `.accent` draws an absolutely positioned underline anchored
 to the element's box, so on a phrase that wraps it lands under the last line

@@ -107,7 +107,7 @@ export default function ProductsPage() {
             <img src="/assets/icons-ai-ibm/build--run.svg" alt="" width="24" height="24" />
             <h2>Manufacturing CPQ</h2>
             <p>Quote with real cost and capacity in view.</p>
-            <Link href="/cpq/platform">Explore the demo <span aria-hidden="true">↗</span></Link>
+            <Link href="/cpq">Explore the demo <span aria-hidden="true">↗</span></Link>
           </article>
           <article>
             <img src="/assets/icons-ai-ibm/delivery-settings.svg" alt="" width="24" height="24" />

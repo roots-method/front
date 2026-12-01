@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import CtaPanel from "@/components/CtaPanel";
-import InlineSvg from "@/components/InlineSvg";
 
 export const metadata: Metadata = {
   title: "Our Flow: four stages, one continuous engagement",
@@ -101,8 +100,6 @@ export default function OurFlowPage() {
             long-term performance, we stay in the room.
           </p>
         </div>
-
-        <InlineSvg src="/assets/art/flow-art.svg" className="flow-art" />
       </section>
 
       <section className="flow-stack" aria-label="Our engagement process">
