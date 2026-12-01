@@ -1,15 +1,15 @@
 /* Editorial Systems treatment for Arka ONE and implementation services. */
 body:has(.products-editorial) { --products-canvas: #f1f1f1; --products-surface: #a7bbc0; --products-ink: #000; --products-night: #090909; background: var(--products-canvas); }
 body:has(.products-editorial) .site-shell { width: min(100%, 1600px); padding: 0; }
-body:has(.products-editorial) .nav { position: relative; z-index: 10; margin: 0; padding: 1rem clamp(1.25rem, 5vw, 5rem); border-color: var(--products-ink); background: var(--products-canvas); font-family: var(--font-urbanist), sans-serif; }
+body:has(.products-editorial) .nav { position: relative; z-index: 10; margin: 0; padding: 1rem clamp(1.25rem, 5vw, 5rem); border-color: var(--products-ink); background: var(--products-canvas); font-family: var(--font); }
 body:has(.products-editorial) .nav--scrolled { background: var(--products-canvas); box-shadow: none; }
 body:has(.products-editorial) .brand__name, body:has(.products-editorial) .nav__link, body:has(.products-editorial) .nav__link:hover, body:has(.products-editorial) .nav__link:focus-visible { color: var(--products-ink); }
 body:has(.products-editorial) .nav__link { font-size: .78rem; font-weight: 600; text-transform: uppercase; }
 body:has(.products-editorial) .btn--nav { border-radius: 0; background: var(--products-ink); box-shadow: none; color: var(--products-canvas); }
 body:has(.products-editorial) .btn--primary::after { border-color: var(--products-surface); }
-body:has(.products-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--products-canvas); font-family: var(--font-urbanist), sans-serif; }
+body:has(.products-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--products-canvas); font-family: var(--font); }
 
-.products-editorial { overflow: hidden; background: var(--products-canvas); color: var(--products-ink); font-family: var(--font-urbanist), sans-serif; }
+.products-editorial { overflow: hidden; background: var(--products-canvas); color: var(--products-ink); font-family: var(--font); }
 .products-editorial h1, .products-editorial h2, .products-editorial h3, .products-editorial p, .products-editorial a, .products-editorial li, .products-editorial span { font-family: inherit; }
 .products-editorial__eyebrow { margin: 0; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
 .products-editorial__hero {

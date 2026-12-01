@@ -20,7 +20,7 @@ body:has(.home-editorial) .nav {
   padding: 1rem clamp(1.25rem, 5vw, 5rem);
   border-color: var(--home-ink);
   background: var(--home-canvas);
-  font-family: var(--font-urbanist), sans-serif;
+  font-family: var(--font);
 }
 
 body:has(.home-editorial) .nav--scrolled { background: var(--home-canvas); box-shadow: none; }
@@ -32,7 +32,7 @@ body:has(.home-editorial) .nav__link { font-size: .78rem; font-weight: 600; text
 body:has(.home-editorial) .btn--nav { border-radius: 0; background: var(--home-ink); box-shadow: none; color: var(--home-canvas); }
 body:has(.home-editorial) .btn--primary::after { border-color: var(--home-surface); }
 
-.home-editorial { background: var(--home-canvas); color: var(--home-ink); font-family: var(--font-urbanist), sans-serif; overflow: hidden; }
+.home-editorial { background: var(--home-canvas); color: var(--home-ink); font-family: var(--font); overflow: hidden; }
 .home-editorial h1, .home-editorial h2, .home-editorial h3, .home-editorial p, .home-editorial a, .home-editorial li { font-family: inherit; }
 .home-editorial__eyebrow { margin: 0; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
 .home-editorial__hero {
@@ -114,7 +114,7 @@ body:has(.home-editorial) .btn--primary::after { border-color: var(--home-surfac
 .home-editorial__closing-button { grid-column: 2; justify-self: start; margin-top: 2rem; background: var(--home-ink); color: var(--home-canvas); }
 .home-editorial__closing-button:hover, .home-editorial__closing-button:focus-visible { background: var(--home-surface); color: var(--home-ink); }
 
-body:has(.home-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--home-canvas); font-family: var(--font-urbanist), sans-serif; }
+body:has(.home-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--home-canvas); font-family: var(--font); }
 
 @media (max-width: 760px) {
   .home-editorial__hero {

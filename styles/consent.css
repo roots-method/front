@@ -8,7 +8,7 @@
   border-top: 1px solid #a7bbc0;
   background: #090909;
   color: #f1f1f1;
-  font-family: var(--font-urbanist), sans-serif;
+  font-family: var(--font);
   transform: translateY(100%);
   transition: transform 0.28s ease;
 }
@@ -71,7 +71,7 @@
   background: #a7bbc0 !important;
   box-shadow: none !important;
   color: #000 !important;
-  font-family: var(--font-urbanist), sans-serif;
+  font-family: var(--font);
   font-size: 0.74rem !important;
   font-weight: 700;
 
@@ -89,7 +89,7 @@
   padding: 0 1rem;
   background: transparent;
   color: #f1f1f1;
-  font: 700 0.74rem var(--font-urbanist), sans-serif;
+  font: 700 0.74rem var(--font);
 
   text-transform: uppercase;
   cursor: pointer;

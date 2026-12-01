@@ -8,15 +8,15 @@ body:has(.software-editorial) {
 }
 
 body:has(.software-editorial) .site-shell { width: min(100%, 1600px); padding: 0; }
-body:has(.software-editorial) .nav { position: relative; z-index: 10; margin: 0; padding: 1rem clamp(1.25rem, 5vw, 5rem); border-color: var(--software-ink); background: var(--software-canvas); font-family: var(--font-urbanist), sans-serif; }
+body:has(.software-editorial) .nav { position: relative; z-index: 10; margin: 0; padding: 1rem clamp(1.25rem, 5vw, 5rem); border-color: var(--software-ink); background: var(--software-canvas); font-family: var(--font); }
 body:has(.software-editorial) .nav--scrolled { background: var(--software-canvas); box-shadow: none; }
 body:has(.software-editorial) .brand__name, body:has(.software-editorial) .nav__link, body:has(.software-editorial) .nav__link:hover, body:has(.software-editorial) .nav__link:focus-visible { color: var(--software-ink); }
 body:has(.software-editorial) .nav__link { font-size: .78rem; font-weight: 600; text-transform: uppercase; }
 body:has(.software-editorial) .btn--nav { border-radius: 0; background: var(--software-ink); box-shadow: none; color: var(--software-canvas); }
 body:has(.software-editorial) .btn--primary::after { border-color: var(--software-surface); }
-body:has(.software-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--software-canvas); font-family: var(--font-urbanist), sans-serif; }
+body:has(.software-editorial) .site-footer { margin: 0; padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem) 1.5rem; border: 0; background: var(--software-canvas); font-family: var(--font); }
 
-.software-editorial { overflow: hidden; background: var(--software-canvas); color: var(--software-ink); font-family: var(--font-urbanist), sans-serif; }
+.software-editorial { overflow: hidden; background: var(--software-canvas); color: var(--software-ink); font-family: var(--font); }
 .software-editorial h1, .software-editorial h2, .software-editorial h3, .software-editorial p, .software-editorial a, .software-editorial li, .software-editorial span { font-family: inherit; }
 .software-editorial__eyebrow { margin: 0; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
 .software-editorial__hero {

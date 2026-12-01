@@ -1,12 +1,12 @@
 body:has(.contact-editorial) { --contact-canvas:#f1f1f1; --contact-surface:#a7bbc0; --contact-ink:#000; --contact-night:#090909; background:var(--contact-canvas); }
 body:has(.contact-editorial) .site-shell { width:min(100%,1600px); padding:0; }
-body:has(.contact-editorial) .nav { position:relative; z-index:10; margin:0; padding:1rem clamp(1.25rem,5vw,5rem); border-color:var(--contact-ink); background:var(--contact-canvas); font-family:var(--font-urbanist),sans-serif; }
+body:has(.contact-editorial) .nav { position:relative; z-index:10; margin:0; padding:1rem clamp(1.25rem,5vw,5rem); border-color:var(--contact-ink); background:var(--contact-canvas); font-family:var(--font); }
 body:has(.contact-editorial) .nav--scrolled { background:var(--contact-canvas); box-shadow:none; }
 body:has(.contact-editorial) .brand__name, body:has(.contact-editorial) .nav__link, body:has(.contact-editorial) .nav__link:hover, body:has(.contact-editorial) .nav__link:focus-visible { color:var(--contact-ink); }
 body:has(.contact-editorial) .nav__link { font-size:.78rem; font-weight:600; text-transform:uppercase; }
 body:has(.contact-editorial) .btn--nav { border-radius:0; background:var(--contact-ink); color:var(--contact-canvas); box-shadow:none; }
-body:has(.contact-editorial) .site-footer { margin:0; padding:clamp(3rem,6vw,5rem) clamp(1.25rem,5vw,5rem) 1.5rem; border:0; background:var(--contact-canvas); font-family:var(--font-urbanist),sans-serif; }
-.contact-editorial { overflow:hidden; background:var(--contact-canvas); color:var(--contact-ink); font-family:var(--font-urbanist),sans-serif; }
+body:has(.contact-editorial) .site-footer { margin:0; padding:clamp(3rem,6vw,5rem) clamp(1.25rem,5vw,5rem) 1.5rem; border:0; background:var(--contact-canvas); font-family:var(--font); }
+.contact-editorial { overflow:hidden; background:var(--contact-canvas); color:var(--contact-ink); font-family:var(--font); }
 .contact-editorial h1,.contact-editorial h2,.contact-editorial p,.contact-editorial a,.contact-editorial li,.contact-editorial span,.contact-editorial label,.contact-editorial input,.contact-editorial textarea,.contact-editorial button { font-family:inherit; }
 .contact-editorial__eyebrow { margin:0; font-size:.7rem; font-weight:700; text-transform:uppercase; }
 .contact-editorial__hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(22rem,.9fr); min-height:38rem; border-bottom:1px solid var(--contact-ink); }

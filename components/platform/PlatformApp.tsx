@@ -113,9 +113,9 @@ export default function PlatformApp() {
   return (
     <div className="platform-app">
       <aside className={`platform-sidebar${mobileNav ? " is-open" : ""}`} aria-label="Platform navigation">
-        <div className="platform-brand" aria-label="Manufacturing CPQ and Sales Operations Platform"><img src="/assets/arka-logo-mark.png" alt="Arka"/><span><b>Manufacturing CPQ</b><small>and Sales Operations Platform</small></span></div>
-        <nav>{views.filter(view => view !== "settings").map((view) => <button key={view} className={activeView === view ? "is-active" : ""} onClick={() => navigate(view)}><span><PlatformIcon name={view}/></span>{navLabels[view]}{view === "inquiries" && <em>{state.inquiries.filter((item) => item.status === "New").length}</em>}</button>)}</nav>
-        <div className="platform-sidebar__foot"><button className={activeView==="settings"?"is-active":""} aria-label="Settings" title="Settings" onClick={()=>navigate("settings")}><PlatformIcon name="settings"/><span>Settings</span></button><button onClick={reset} aria-label="Reset Approcool demo" title="Reset Approcool demo"><PlatformIcon name="reset" size={18}/> <span>Reset Approcool demo</span></button><div className="platform-profile"><span>{settings.name.split(" ").map(word=>word[0]).join("").slice(0,2)}</span><p><b>{settings.name}</b><small>{settings.role}</small></p></div></div>
+        <div className="platform-brand" aria-label="Manufacturing CPQ and Sales Operations Platform"><span><b>Manufacturing<br/>CPQ</b></span></div>
+        <nav>{views.filter(view => view !== "settings").map((view) => <button key={view} className={activeView === view ? "is-active" : ""} onClick={() => navigate(view)}>{navLabels[view]}</button>)}</nav>
+        <div className="platform-sidebar__foot"><button className={activeView==="settings"?"is-active":""} aria-label="Settings" title="Settings" onClick={()=>navigate("settings")}><span>Settings</span></button><button onClick={reset} aria-label="Reset Approcool demo" title="Reset Approcool demo"><span>Reset Approcool demo</span></button><div className="platform-profile"><p><b>{settings.name}</b><small>{settings.role}</small></p></div></div>
       </aside>
       <div className="platform-main">
         <header className="platform-header">

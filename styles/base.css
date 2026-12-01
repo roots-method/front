@@ -88,13 +88,11 @@
   --viz-halo-strong: var(--n-100);
   --viz-grey-dot: var(--n-400);
 
-  /* next/font self-hosts these; the quoted names stay as a fallback for any
-     surface that renders before the font variables are attached. */
-  --font: var(--font-albert-sans), "Albert Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  /* next/font self-hosts Instrument Sans. */
+  --font: var(--font-instrument-sans, "Instrument Sans"), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, "Noto Sans", sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji";
-  --font-heading: var(--font-albert-sans), "Albert Sans", -apple-system,
-    BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font);
   --maxw: 1400px;
   --shell-gutter: clamp(1.25rem, 5vw, 3rem);
 }
@@ -204,7 +202,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Supporting display copy belongs to the same typographic system as its
    headline. Paragraphs outside these named hero and section treatments keep
-   the shared Albert Sans body token. */
+   the shared body font token. */
 .hero__lede,
 .hero__tagline,
 .page-hero p,

@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     title: "Contact Arka",
     description:
       "Bring the workflow that costs you most. We will help identify the next system worth building.",
-    images: [{ url: "/assets/arka-social-card.png", width: 1200, height: 630, alt: "Contact Arka" }],
+    images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: "Contact Arka" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Contact Arka",
     description: "Bring the workflow that costs you most. We will help identify the next system worth building.",
-    images: ["/assets/arka-social-card.png"],
+    images: ["/assets/arka-social-card-v2.png"],
   },
 };
 

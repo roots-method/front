@@ -28,3 +28,6 @@ next-env.d.ts
 # not part of the deployed app. It still exists in history before that commit
 # if it is ever needed again.
 legacy/
+
+# Local slide-authoring dependency link
+/artifacts/slides/arka-flyer/build/node_modules
