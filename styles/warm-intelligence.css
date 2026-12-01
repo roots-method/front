@@ -61,6 +61,24 @@ body:not(:has(.platform-app)) :is(p, li, dd, input, textarea, select, button) {
   font-weight: 400;
 }
 
+body:not(:has(.platform-app)) :is(
+  .eyebrow,
+  .home-editorial__eyebrow,
+  .software-editorial__eyebrow,
+  .products-editorial__eyebrow,
+  .about-editorial__eyebrow,
+  .contact-editorial__eyebrow,
+  .case-notes__eyebrow,
+  .case-article__label,
+  .case-notes-related > div > p,
+  .case-notes-detail__closing > p,
+  .results-stats__eyebrow,
+  .cookie-banner__eyebrow
+) {
+  font-size: 0.8em;
+  font-weight: 600;
+}
+
 /* Public actions share one approachable radius. CPQ keeps its own product UI. */
 body:not(:has(.platform-app))
   :is(button, .btn, [role="button"], .nav__link--cta, .site-footer__inquiry, .site-footer__social-link, a[class*="__button"], .about-editorial__closing a:first-child) {
@@ -186,7 +204,6 @@ body:has(.contact-editorial) {
 :is(.home-editorial__eyebrow, .software-editorial__eyebrow, .products-editorial__eyebrow, .about-editorial__eyebrow, .contact-editorial__eyebrow) {
   color: var(--warm-accent-strong);
   font-family: var(--font-albert-sans), "Albert Sans", sans-serif;
-  font-weight: 500;
 }
 
 /* Content and feature surfaces */
