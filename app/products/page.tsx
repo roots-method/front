@@ -3,21 +3,21 @@ import Link from "next/link";
 import { BOOKING_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Products: Arka ONE",
+  title: "Products: Manufacturing CPQ and Arka ONE",
   description:
-    "Arka ONE brings Communication, Collaboration and Content together. We configure Zoho One, Google Workspace and your sales stack, then connect them so they behave like one system.",
+    "Explore Arka’s Manufacturing CPQ demo or get help deploying Google Workspace, Zoho One and CRM tools with Arka ONE.",
   alternates: { canonical: "/products" },
   openGraph: {
     url: "/products",
-    title: "Products: Arka ONE",
+    title: "Products: Manufacturing CPQ and Arka ONE",
     description:
-      "Make the tools your team already knows work the way you need them to be effective, proactive and accountable.",
+      "Explore the Manufacturing CPQ demo and workspace or CRM implementation.",
     images: [{ url: "/assets/arka-social-card.png", width: 1200, height: 630, alt: "Arka ONE connected business tools" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Products: Arka ONE",
-    description: "Make the tools your team already knows work the way you need them to be effective, proactive and accountable.",
+    title: "Products: Manufacturing CPQ and Arka ONE",
+    description: "Explore the Manufacturing CPQ demo and workspace or CRM implementation.",
     images: ["/assets/arka-social-card.png"],
   },
 };
@@ -98,26 +98,32 @@ export default function ProductsPage() {
     <div className="products-editorial">
       <section className="products-editorial__hero" aria-labelledby="products-title">
         <div className="products-editorial__hero-copy">
-          <p className="products-editorial__eyebrow">Arka ONE / Product deployment</p>
-          <h1 id="products-title">Bring your three Cs into one place.</h1>
-          <div className="products-editorial__three-cs" aria-label="Communication, collaboration and content">
-            <span>Communication</span><span>Collaboration</span><span>Content</span>
-          </div>
-          <p>Install the tools your team already knows, configured to make work more effective, proactive and accountable.</p>
-          <div className="products-editorial__actions">
-            <Link className="products-editorial__button" href="/contact">Talk to us about your stack <span aria-hidden="true">↗</span></Link>
-            <a className="products-editorial__text-link" href={BOOKING_URL} target="_blank" rel="noopener">Book a 40-min call <span aria-hidden="true">→</span></a>
-          </div>
+          <p className="products-editorial__eyebrow">Products and implementations</p>
+          <h1 id="products-title">Choose the right tools for the way you work.</h1>
+          <p>Explore Arka’s quoting platform or get help setting up the tools your team already uses.</p>
         </div>
-        <div className="products-editorial__hero-art" aria-hidden="true">
-          <span className="products-editorial__hero-art-index">02 / PRODUCTS</span>
-          <span className="products-editorial__hero-orb products-editorial__hero-orb--one" />
-          <span className="products-editorial__hero-orb products-editorial__hero-orb--two" />
-          <span className="products-editorial__hero-orb products-editorial__hero-orb--three" />
-          <span className="products-editorial__hero-line products-editorial__hero-line--one" />
-          <span className="products-editorial__hero-line products-editorial__hero-line--two" />
-          <span className="products-editorial__hero-caption">TOOLS YOUR TEAM<br />ALREADY TRUSTS</span>
+        <div className="products-editorial__catalog">
+          <article>
+            <img src="/assets/icons-ai-ibm/build--run.svg" alt="" width="24" height="24" />
+            <h2>Manufacturing CPQ</h2>
+            <p>Quote with real cost and capacity in view.</p>
+            <Link href="/cpq/platform">Explore the demo <span aria-hidden="true">↗</span></Link>
+          </article>
+          <article>
+            <img src="/assets/icons-ai-ibm/delivery-settings.svg" alt="" width="24" height="24" />
+            <h2>Workspace and CRM</h2>
+            <p>Deploy Google Workspace, Zoho and sales tools.</p>
+            <Link href="#what-we-deploy">Explore implementation <span aria-hidden="true">→</span></Link>
+          </article>
         </div>
+      </section>
+
+      <section className="products-editorial__implementation" aria-labelledby="products-implementation-title">
+        <div>
+          <p className="products-editorial__eyebrow">Implementation</p>
+          <h2 id="products-implementation-title">Set up around your team</h2>
+        </div>
+        <p>Configure workflows and train the people who use them every day.</p>
       </section>
 
       <section className="products-editorial__platforms" aria-labelledby="what-we-deploy">

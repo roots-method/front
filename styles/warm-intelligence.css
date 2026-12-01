@@ -259,14 +259,14 @@ body:has(.contact-editorial) {
   color: var(--warm-ink);
 }
 
-:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__button, .products-editorial__closing-button, .about-editorial__closing a:first-child) {
+:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child) {
   background: var(--warm-night);
   color: var(--warm-light);
   font-weight: 500;
 }
 
-:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__button, .products-editorial__closing-button, .about-editorial__closing a:first-child):hover,
-:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__button, .products-editorial__closing-button, .about-editorial__closing a:first-child):focus-visible {
+:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child):hover,
+:is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child):focus-visible {
   background: var(--warm-accent);
   color: var(--warm-light);
 }
