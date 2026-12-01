@@ -15,8 +15,7 @@
       <circle cx="4" cy="4" r="3.1" fill="#c8d2cc" opacity=".72"/>
     </pattern>
   </defs>
-  <rect width="1600" height="900" rx="36" fill="#10201c"/>
-  <ellipse cx="800" cy="444" rx="395" ry="108" fill="none" stroke="#c8d2cc" stroke-width="2" opacity=".34" transform="rotate(-11 800 444)"/>
+  <ellipse cx="800" cy="444" rx="350" ry="108" fill="none" stroke="#45665a" stroke-width="2" opacity=".42" transform="rotate(-11 800 444)"/>
   <circle cx="1170" cy="340" r="8" fill="#e2a84a" filter="url(#glow)"/>
   <circle cx="800" cy="444" r="282" fill="url(#globe)" stroke="#c8d2cc" stroke-width="2" opacity=".98"/>
   <g clip-path="url(#sphere)" fill="none" stroke="#c8d2cc" opacity=".16">

@@ -97,7 +97,7 @@ export default function ConnectedGlobe() {
     const context = canvas.getContext("2d");
     if (!context) return;
 
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
     let width = 0;
     let height = 0;
     let rotation = 0.8;
@@ -114,10 +114,6 @@ export default function ConnectedGlobe() {
       canvas.height = Math.round(height * ratio);
       context.setTransform(ratio, 0, 0, ratio, 0, 0);
     };
-
-    const observer = new ResizeObserver(fit);
-    observer.observe(canvas);
-    fit();
 
     const project = (vector: Vector3, centerX: number, centerY: number, radius: number): ProjectedPoint => ({
       x: centerX + vector[0] * radius,
@@ -186,11 +182,11 @@ export default function ConnectedGlobe() {
       const duration = 1.35;
       const gap = 0.55;
       const cycle = ROUTES.length * (duration + gap) + 2.8;
-      const cycleTime = reducedMotion ? cycle : elapsed % cycle;
+      const cycleTime = motionPreference.matches ? cycle : elapsed % cycle;
 
       ROUTES.forEach((route, index) => {
         const start = index * (duration + gap);
-        const progress = reducedMotion ? 1 : Math.max(0, Math.min(1, (cycleTime - start) / duration));
+        const progress = Math.max(0, Math.min(1, (cycleTime - start) / duration));
         if (progress <= 0) return;
 
         context.beginPath();
@@ -241,13 +237,13 @@ export default function ConnectedGlobe() {
       context.save();
       context.translate(centerX, centerY);
       context.rotate(-0.22);
-      context.strokeStyle = "rgba(200,210,204,.32)";
+      context.strokeStyle = "rgba(52,88,76,.42)";
       context.lineWidth = 1.2;
       context.beginPath();
       context.ellipse(0, 0, radius * 1.17, radius * 0.34, 0, 0, TAU);
       context.stroke();
 
-      const angle = reducedMotion ? 0.7 : elapsed * 0.55;
+      const angle = motionPreference.matches ? 0.7 : elapsed * 0.55;
       const orbitX = Math.cos(angle) * radius * 1.17;
       const orbitY = Math.sin(angle) * radius * 0.34;
       context.fillStyle = "#e2a84a";
@@ -261,23 +257,31 @@ export default function ConnectedGlobe() {
     };
 
     const draw = (now: number) => {
+      const reducedMotion = motionPreference.matches;
       const delta = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
       if (!reducedMotion) rotation += delta * 0.105;
 
-      const elapsed = (now - startTime) / 1000;
+      const elapsed = reducedMotion ? 0 : (now - startTime) / 1000;
       context.clearRect(0, 0, width, height);
 
       const centerX = width * 0.5;
-      const centerY = height * 0.48;
-      const radius = Math.min(width, height) * 0.315;
+      const centerY = height * 0.5;
+      const radius = Math.min(width, height) * 0.34;
+      if (radius <= 0) return;
 
       drawOrbit(centerX, centerY, radius, elapsed);
       context.save();
       context.beginPath();
       context.arc(centerX, centerY, radius, 0, TAU);
       context.clip();
-      context.fillStyle = "#142d27";
+      const sphere = context.createRadialGradient(
+        centerX - radius * 0.3, centerY - radius * 0.35, 0,
+        centerX, centerY, radius,
+      );
+      sphere.addColorStop(0, "#36584d");
+      sphere.addColorStop(1, "#10201c");
+      context.fillStyle = sphere;
       context.fillRect(centerX - radius, centerY - radius, radius * 2, radius * 2);
       drawGrid(centerX, centerY, radius);
       drawLand(centerX, centerY, radius);
@@ -290,13 +294,26 @@ export default function ConnectedGlobe() {
       context.arc(centerX, centerY, radius, 0, TAU);
       context.stroke();
 
-      frameId = requestAnimationFrame(draw);
+      if (!canvas.hasAttribute("data-ready")) canvas.setAttribute("data-ready", "");
+      if (!reducedMotion) frameId = requestAnimationFrame(draw);
     };
 
-    frameId = requestAnimationFrame(draw);
+    const requestDraw = () => {
+      cancelAnimationFrame(frameId);
+      frameId = requestAnimationFrame(draw);
+    };
+    const observer = new ResizeObserver(() => {
+      fit();
+      requestDraw();
+    });
+    fit();
+    observer.observe(canvas);
+    motionPreference.addEventListener("change", requestDraw);
+    requestDraw();
 
     return () => {
       observer.disconnect();
+      motionPreference.removeEventListener("change", requestDraw);
       cancelAnimationFrame(frameId);
     };
   }, []);
@@ -304,7 +321,6 @@ export default function ConnectedGlobe() {
   return (
     <div className="home-editorial__globe" aria-hidden="true">
       <canvas ref={canvasRef} />
-      <span>Signals become systems</span>
     </div>
   );
 }

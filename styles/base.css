@@ -191,9 +191,10 @@ body {
   line-height: 1.55;
 }
 
-/* Headings use the shared public display face. */
+/* Shared heading typography. */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
+  letter-spacing: -0.03em;
 }
 
 /* Kickers are subheadings in everything but tag name. */

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getPublishedCaseStudy } from "@/lib/case-studies";
 import { BOOKING_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Software: custom systems built around your operations",
   description:
-    "Arka builds custom software shaped around how your business already works. Start with a free hour of consulting to find the real gaps, and only build once the business case is clear.",
+    "Arka builds custom software that connects the tools your team relies on. Start with a free 40-minute scoping call to identify the workflow worth improving.",
   alternates: { canonical: "/software" },
   openGraph: {
     url: "/software",
@@ -91,27 +92,45 @@ const WHY = [
 const TECH = ["Anthropic", "AWS", "Azure", "n8n", "Make"];
 
 export default function SoftwarePage() {
+  const featuredCase = getPublishedCaseStudy("appointment-intake-operations");
+
   return (
     <div className="software-editorial">
       <section className="software-editorial__hero" aria-labelledby="software-title">
         <div className="software-editorial__hero-copy">
-          <p className="software-editorial__eyebrow">Software / Custom AI systems</p>
-          <h1 id="software-title">Custom digital solutions, shaped around your business.</h1>
-          <p>
-            Software that complements your existing profit-making machine—built around the work your team already does, and the outcomes it needs to reach.
-          </p>
+          <p className="software-editorial__eyebrow">Custom software for enterprise operations</p>
+          <h1 id="software-title">Build where your systems fall short.</h1>
+          <p>Connect the tools you rely on and give your team one place to manage the work between them.</p>
           <div className="software-editorial__actions">
-            <a className="software-editorial__button" href={BOOKING_URL} target="_blank" rel="noopener">Claim your free 40-min consult <span aria-hidden="true">↗</span></a>
-            <Link className="software-editorial__text-link" href="/contact">Get in touch <span aria-hidden="true">→</span></Link>
+            <a className="software-editorial__button" href={BOOKING_URL} target="_blank" rel="noopener">Discuss your workflow <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div className="software-editorial__hero-art">
-          <span className="software-editorial__art-label">01 / SOFTWARE</span>
-          <img src="/assets/tools-banner-tpchg.svg" alt="AI automation platform tools" />
-          <span className="software-editorial__shape software-editorial__shape--one" aria-hidden="true" />
-          <span className="software-editorial__shape software-editorial__shape--two" aria-hidden="true" />
-        </div>
+        <figure className="software-editorial__network">
+          <figcaption>From separate tools to one shared view</figcaption>
+          <ul className="software-editorial__network-sources" aria-label="Example source tools">
+            <li>CRM</li><li>Inbox</li><li>Spreadsheets</li>
+          </ul>
+          <div className="software-editorial__network-lines" aria-hidden="true"><span /><span /><span /></div>
+          <div className="software-editorial__network-workspace">
+            <img src="/assets/icons-ai-ibm/branch.svg" alt="" width="24" height="24" />
+            <div><strong>Shared operations workspace</strong><p>One queue, with a clear owner for each task</p></div>
+          </div>
+        </figure>
       </section>
+
+      {featuredCase && (
+        <section className="software-editorial__featured-case" aria-labelledby="software-featured-case">
+          <div>
+            <p className="software-editorial__eyebrow">Case work</p>
+            <h2 id="software-featured-case">
+              <Link href={`/case-study?slug=${featuredCase.slug}`}>
+                {featuredCase.title} <span aria-hidden="true">↗</span>
+              </Link>
+            </h2>
+          </div>
+          <p>One workspace for provider calendars, reminders and follow-ups across three clinics.</p>
+        </section>
+      )}
 
       <section className="software-editorial__problems" aria-labelledby="problems-title">
         <div className="software-editorial__problems-intro">

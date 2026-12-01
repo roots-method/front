@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ConnectedGlobe from "@/components/ConnectedGlobe";
+import { getPublishedCaseStudy } from "@/lib/case-studies";
 import { BOOKING_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -94,6 +95,8 @@ const CLIENTS = [
 
 
 export default function HomePage() {
+  const featuredCase = getPublishedCaseStudy("appointment-intake-operations");
+
   return (
     <div className="home-editorial">
       <section className="home-editorial__hero" aria-labelledby="home-title">
@@ -101,7 +104,7 @@ export default function HomePage() {
           <p className="home-editorial__eyebrow">AI systems for enterprise operations</p>
           <h1 id="home-title">Turn operational friction into flow.</h1>
           <p className="home-editorial__lede">
-            We design and build intelligent software that connects fragmented tools, removes manual handoffs, and helps your operations move as one system.
+            We build intelligent software that connects fragmented tools and removes manual handoffs.
           </p>
           <div className="home-editorial__actions">
             <Link className="home-editorial__button" href="/contact">
@@ -112,10 +115,22 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-        <div className="home-editorial__art home-editorial__art--globe" aria-hidden="true">
-          <ConnectedGlobe />
-        </div>
+        <ConnectedGlobe />
       </section>
+
+      {featuredCase && (
+        <section className="home-editorial__featured-case" aria-labelledby="home-featured-case">
+          <div>
+            <p className="home-editorial__eyebrow">Featured case</p>
+            <h2 id="home-featured-case">
+              <Link href={`/case-study?slug=${featuredCase.slug}`}>
+                {featuredCase.title} <span aria-hidden="true">↗</span>
+              </Link>
+            </h2>
+          </div>
+          <p>Three clinics connected in one shared front-desk workspace.</p>
+        </section>
+      )}
 
       <section className="home-editorial__services" aria-labelledby="what-arka-does">
         <div className="home-editorial__section-heading">

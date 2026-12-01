@@ -6,7 +6,7 @@
 .cpq-architecture main { width:min(1400px,100%); margin:auto; padding:clamp(1.25rem,4vw,4rem); }
 .cpq-architecture__intro { margin-bottom:2.5rem; }
 .cpq-architecture__intro h1 { font-size:clamp(2rem,4vw,4rem); line-height:1.1; font-weight:500; margin:.75rem 0 1rem; }
-.cpq-architecture__label { font-size:.75rem; color:#7f4533; text-transform:uppercase; letter-spacing:.08em; }
+.cpq-architecture__label { font-size:.75rem; color:#7f4533; text-transform:uppercase; }
 .cpq-architecture__diagram { padding:clamp(1rem,2.5vw,2.5rem); background:#10201c; border-radius:1.25rem; color:#f8f5ef; }
 .cpq-architecture__controls { display:flex; justify-content:space-between; gap:1rem; align-items:center; margin-bottom:1.5rem; }
 .cpq-architecture__controls button { border:1px solid #c8d2cc; border-radius:2rem; padding:.65rem 1rem; background:transparent; color:inherit; }
