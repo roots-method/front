@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     title: "Arka — Your AI digital partner",
     description:
       "Turn complex, manual work into connected systems that move with your business.",
-    images: [{ url: "/assets/arka-social-card.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
+    images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Arka — Your AI digital partner",
     description: "Turn complex, manual work into connected systems that move with your business.",
-    images: ["/assets/arka-social-card.png"],
+    images: ["/assets/arka-social-card-v2.png"],
   },
 };
 

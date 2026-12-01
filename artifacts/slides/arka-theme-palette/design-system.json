@@ -1,0 +1,7340 @@
+{
+  "version": 1,
+  "kind": "slides-derived-design-system",
+  "pageSizePt": {
+    "width": 960,
+    "height": 540
+  },
+  "multiMaster": false,
+  "masters": [
+    {
+      "masterId": "p6",
+      "displayName": "ChatGPT",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {},
+      "placeholderObjectIds": [],
+      "protectedRegions": []
+    }
+  ],
+  "layouts": [
+    {
+      "layoutId": "p7",
+      "masterId": "p6",
+      "name": "BLANK",
+      "displayName": "Blank",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {},
+      "placeholderSlots": [],
+      "signature": {
+        "placeholderCounts": {},
+        "placeholderTypes": [],
+        "textSlotCount": 0,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "h5c1012695bd42155_0_0"
+      ],
+      "usageCount": 6,
+      "protectedRegions": []
+    },
+    {
+      "layoutId": "p8",
+      "masterId": "p6",
+      "name": "TITLE",
+      "displayName": "Title Slide",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {
+        "shape": 2
+      },
+      "placeholderSlots": [
+        {
+          "objectId": "p8_i3",
+          "type": "TITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 96,
+            "y": 204,
+            "width": 768,
+            "height": 78,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.11555555555555555,
+          "aspectRatio": 9.846153846153847,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "middle",
+            "classification": "center-middle",
+            "areaRatio": 0.11555555555555555
+          },
+          "semanticHints": [
+            {
+              "role": "title",
+              "confidence": "high",
+              "reason": "Google placeholder type TITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        },
+        {
+          "objectId": "p8_i2",
+          "type": "SUBTITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 144,
+            "y": 297,
+            "width": 672.0000000000001,
+            "height": 60,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.07777777777777779,
+          "aspectRatio": 11.200000000000001,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "bottom",
+            "classification": "center-bottom",
+            "areaRatio": 0.07777777777777779
+          },
+          "semanticHints": [
+            {
+              "role": "subtitle",
+              "confidence": "high",
+              "reason": "Google placeholder type SUBTITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 28,
+            "1": 24,
+            "2": 20,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        }
+      ],
+      "signature": {
+        "placeholderCounts": {
+          "TITLE": 1,
+          "SUBTITLE": 1
+        },
+        "placeholderTypes": [
+          "SUBTITLE",
+          "TITLE"
+        ],
+        "textSlotCount": 2,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0.19333333333333336,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [],
+      "usageCount": 0,
+      "protectedRegions": []
+    },
+    {
+      "layoutId": "p9",
+      "masterId": "p6",
+      "name": "Section Header",
+      "displayName": "Section Header",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {
+        "shape": 1
+      },
+      "placeholderSlots": [
+        {
+          "objectId": "p9_i2",
+          "type": "TITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 96,
+            "y": 225,
+            "width": 768,
+            "height": 90,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.13333333333333333,
+          "aspectRatio": 8.533333333333333,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "middle",
+            "classification": "center-middle",
+            "areaRatio": 0.13333333333333333
+          },
+          "semanticHints": [
+            {
+              "role": "title",
+              "confidence": "high",
+              "reason": "Google placeholder type TITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        }
+      ],
+      "signature": {
+        "placeholderCounts": {
+          "TITLE": 1
+        },
+        "placeholderTypes": [
+          "TITLE"
+        ],
+        "textSlotCount": 1,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0.13333333333333333,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [],
+      "usageCount": 0,
+      "protectedRegions": []
+    },
+    {
+      "layoutId": "p10",
+      "masterId": "p6",
+      "name": "Title and Body",
+      "displayName": "Title and Body",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {
+        "shape": 2
+      },
+      "placeholderSlots": [
+        {
+          "objectId": "p10_i3",
+          "type": "TITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 42,
+            "width": 852,
+            "height": 66,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.10847222222222222,
+          "aspectRatio": 12.909090909090908,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "top",
+            "classification": "center-top",
+            "areaRatio": 0.10847222222222222
+          },
+          "semanticHints": [
+            {
+              "role": "title",
+              "confidence": "high",
+              "reason": "Google placeholder type TITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        },
+        {
+          "objectId": "p10_i2",
+          "type": "BODY",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 150,
+            "width": 852,
+            "height": 336.00000000000006,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.5522222222222223,
+          "aspectRatio": 2.535714285714285,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "middle",
+            "classification": "center-middle",
+            "areaRatio": 0.5522222222222223
+          },
+          "semanticHints": [
+            {
+              "role": "body",
+              "confidence": "high",
+              "reason": "Google placeholder type BODY"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 28,
+            "1": 24,
+            "2": 20,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        }
+      ],
+      "signature": {
+        "placeholderCounts": {
+          "TITLE": 1,
+          "BODY": 1
+        },
+        "placeholderTypes": [
+          "BODY",
+          "TITLE"
+        ],
+        "textSlotCount": 2,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0.6606944444444445,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [],
+      "usageCount": 0,
+      "protectedRegions": []
+    },
+    {
+      "layoutId": "p11",
+      "masterId": "p6",
+      "name": "Title and Two Column",
+      "displayName": "Title and Two Column",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {
+        "shape": 3
+      },
+      "placeholderSlots": [
+        {
+          "objectId": "p11_i4",
+          "type": "TITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 42,
+            "width": 852,
+            "height": 66,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.10847222222222222,
+          "aspectRatio": 12.909090909090908,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "top",
+            "classification": "center-top",
+            "areaRatio": 0.10847222222222222
+          },
+          "semanticHints": [
+            {
+              "role": "title",
+              "confidence": "high",
+              "reason": "Google placeholder type TITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        },
+        {
+          "objectId": "p11_i2",
+          "type": "BODY",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 150,
+            "width": 396,
+            "height": 336.00000000000006,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.2566666666666667,
+          "aspectRatio": 1.1785714285714284,
+          "panel": {
+            "horizontal": "left",
+            "vertical": "middle",
+            "classification": "left-middle",
+            "areaRatio": 0.2566666666666667
+          },
+          "semanticHints": [
+            {
+              "role": "body",
+              "confidence": "high",
+              "reason": "Google placeholder type BODY"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 28,
+            "1": 24,
+            "2": 20,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        },
+        {
+          "objectId": "p11_i3",
+          "type": "BODY",
+          "index": 1,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 510,
+            "y": 150,
+            "width": 396,
+            "height": 336.00000000000006,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.2566666666666667,
+          "aspectRatio": 1.1785714285714284,
+          "panel": {
+            "horizontal": "right",
+            "vertical": "middle",
+            "classification": "right-middle",
+            "areaRatio": 0.2566666666666667
+          },
+          "semanticHints": [
+            {
+              "role": "body",
+              "confidence": "high",
+              "reason": "Google placeholder type BODY"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 28,
+            "1": 24,
+            "2": 20,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        }
+      ],
+      "signature": {
+        "placeholderCounts": {
+          "TITLE": 1,
+          "BODY": 2
+        },
+        "placeholderTypes": [
+          "BODY",
+          "TITLE"
+        ],
+        "textSlotCount": 3,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0.6218055555555556,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [],
+      "usageCount": 0,
+      "protectedRegions": []
+    },
+    {
+      "layoutId": "p12",
+      "masterId": "p6",
+      "name": "Title and One Column",
+      "displayName": "Title and One Column",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "themeColors": {
+        "DARK1": {},
+        "LIGHT1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "DARK2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        },
+        "LIGHT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "ACCENT1": {
+          "red": 0.08235294,
+          "green": 0.3764706,
+          "blue": 0.50980395
+        },
+        "ACCENT2": {
+          "red": 0.9137255,
+          "green": 0.44313726,
+          "blue": 0.19607843
+        },
+        "ACCENT3": {
+          "red": 0.09803922,
+          "green": 0.41960785,
+          "blue": 0.14117648
+        },
+        "ACCENT4": {
+          "red": 0.05882353,
+          "green": 0.61960787,
+          "blue": 0.8352941
+        },
+        "ACCENT5": {
+          "red": 0.627451,
+          "green": 0.16862746,
+          "blue": 0.5764706
+        },
+        "ACCENT6": {
+          "red": 0.30588236,
+          "green": 0.654902,
+          "blue": 0.18039216
+        },
+        "HYPERLINK": {
+          "red": 0.27450982,
+          "green": 0.47058824,
+          "blue": 0.5254902
+        },
+        "FOLLOWED_HYPERLINK": {
+          "red": 0.5882353,
+          "green": 0.3764706,
+          "blue": 0.49019608
+        },
+        "TEXT1": {},
+        "BACKGROUND1": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "TEXT2": {
+          "red": 0.9098039,
+          "green": 0.9098039,
+          "blue": 0.9098039
+        },
+        "BACKGROUND2": {
+          "red": 0.05490196,
+          "green": 0.15686275,
+          "blue": 0.25490198
+        }
+      },
+      "elementKinds": {
+        "shape": 2
+      },
+      "placeholderSlots": [
+        {
+          "objectId": "p12_i3",
+          "type": "TITLE",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 42,
+            "width": 852,
+            "height": 66,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.10847222222222222,
+          "aspectRatio": 12.909090909090908,
+          "panel": {
+            "horizontal": "center",
+            "vertical": "top",
+            "classification": "center-top",
+            "areaRatio": 0.10847222222222222
+          },
+          "semanticHints": [
+            {
+              "role": "title",
+              "confidence": "high",
+              "reason": "Google placeholder type TITLE"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        },
+        {
+          "objectId": "p12_i2",
+          "type": "BODY",
+          "index": 0,
+          "parentObjectId": null,
+          "boundsPt": {
+            "x": 54,
+            "y": 150,
+            "width": 396,
+            "height": 336.00000000000006,
+            "rotatedOrSkewed": false
+          },
+          "areaRatio": 0.2566666666666667,
+          "aspectRatio": 1.1785714285714284,
+          "panel": {
+            "horizontal": "left",
+            "vertical": "middle",
+            "classification": "left-middle",
+            "areaRatio": 0.2566666666666667
+          },
+          "semanticHints": [
+            {
+              "role": "body",
+              "confidence": "high",
+              "reason": "Google placeholder type BODY"
+            }
+          ],
+          "renderedFontSizePtByNesting": {
+            "0": 28,
+            "1": 24,
+            "2": 20,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "6": 18,
+            "7": 18,
+            "8": 18
+          }
+        }
+      ],
+      "signature": {
+        "placeholderCounts": {
+          "TITLE": 1,
+          "BODY": 1
+        },
+        "placeholderTypes": [
+          "BODY",
+          "TITLE"
+        ],
+        "textSlotCount": 2,
+        "mediaSlotCount": 0,
+        "textAreaRatio": 0.3651388888888889,
+        "mediaAreaRatio": 0,
+        "dominantMediaAspectRatio": null,
+        "dominantMediaAreaRatio": null,
+        "dominantMediaPanel": null
+      },
+      "previewSlideIds": [],
+      "usageCount": 0,
+      "protectedRegions": []
+    }
+  ],
+  "slides": [
+    {
+      "slideId": "p1",
+      "index": 0,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": "Arka Technology",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1",
+              "rgbColor": {
+                "red": 0.94509804,
+                "green": 0.94509804,
+                "blue": 0.94509804
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [
+          "p1_i9",
+          "p1_i3",
+          "p1_i4",
+          "p1_i5",
+          "p1_i7",
+          "p1_i8"
+        ],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": true,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [
+          {
+            "objectId": "p1_i9",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 37.5,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i2",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 68.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i3",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 112.5,
+              "width": 757.5,
+              "height": 165,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.24110243055555555,
+            "aspectRatio": 4.590909090909091,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.24110243055555555
+            },
+            "mediaGeometry": null,
+            "textPreview": "AI for enterprise operations",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i4",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 57,
+              "y": 333,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Presentation template",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i5",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 57,
+              "y": 359.25,
+              "width": 352.5,
+              "height": 24,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.016319444444444445,
+            "aspectRatio": 14.6875,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.016319444444444445
+            },
+            "mediaGeometry": null,
+            "textPreview": "A focused system for clear thinking.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i6",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 762.75,
+              "y": 390,
+              "width": 143.25,
+              "height": 96,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.02652777777777778,
+            "aspectRatio": 1.4921875,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.02652777777777778
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i7",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 780,
+              "y": 405,
+              "width": 105,
+              "height": 48.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.009874131944444444,
+            "aspectRatio": 2.1538461538461537,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.009874131944444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "01",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p1_i8",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 781.5,
+              "y": 459,
+              "width": 90,
+              "height": 15,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0026041666666666665,
+            "aspectRatio": 6,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.0026041666666666665
+            },
+            "mediaGeometry": null,
+            "textPreview": "2026",
+            "mediaIdentity": null
+          }
+        ],
+        "contentBearingObjectIds": [
+          "p1_i9",
+          "p1_i3",
+          "p1_i4",
+          "p1_i5",
+          "p1_i7",
+          "p1_i8"
+        ],
+        "slideLocalContentObjectIds": [
+          "p1_i9",
+          "p1_i3",
+          "p1_i4",
+          "p1_i5",
+          "p1_i7",
+          "p1_i8"
+        ],
+        "slideLocalDecorationObjectIds": [
+          "p1_i2",
+          "p1_i6"
+        ]
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    },
+    {
+      "slideId": "p2",
+      "index": 1,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": "Arka Technology",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1",
+              "rgbColor": {
+                "red": 0.654902,
+                "green": 0.73333335,
+                "blue": 0.7529412
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [
+          "p2_i8",
+          "p2_i3",
+          "p2_i4",
+          "p2_i5",
+          "p2_i7"
+        ],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": true,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [
+          {
+            "objectId": "p2_i8",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 37.5,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i2",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 68.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i3",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 104.25,
+              "width": 75,
+              "height": 28.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.004123263888888889,
+            "aspectRatio": 2.6315789473684212,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.004123263888888889
+            },
+            "mediaGeometry": null,
+            "textPreview": "01",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i4",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 160.5,
+              "width": 630,
+              "height": 157.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.19140625,
+            "aspectRatio": 4,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "middle",
+              "classification": "left-middle",
+              "areaRatio": 0.19140625
+            },
+            "mediaGeometry": null,
+            "textPreview": "Section heading",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i5",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 57,
+              "y": 410.25,
+              "width": 442.50000000000006,
+              "height": 22.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.01920572916666667,
+            "aspectRatio": 19.666666666666668,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.01920572916666667
+            },
+            "mediaGeometry": null,
+            "textPreview": "Use this layout to introduce a new chapter in the story.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i6",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 470.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "bottom",
+              "classification": "center-bottom",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p2_i7",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 484.5,
+              "width": 210,
+              "height": 16.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0066840277777777775,
+            "aspectRatio": 12.727272727272727,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.0066840277777777775
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          }
+        ],
+        "contentBearingObjectIds": [
+          "p2_i8",
+          "p2_i3",
+          "p2_i4",
+          "p2_i5",
+          "p2_i7"
+        ],
+        "slideLocalContentObjectIds": [
+          "p2_i8",
+          "p2_i3",
+          "p2_i4",
+          "p2_i5",
+          "p2_i7"
+        ],
+        "slideLocalDecorationObjectIds": [
+          "p2_i2",
+          "p2_i6"
+        ]
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    },
+    {
+      "slideId": "p3",
+      "index": 2,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": "Arka Technology",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1",
+              "rgbColor": {
+                "red": 0.94509804,
+                "green": 0.94509804,
+                "blue": 0.94509804
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [
+          "p3_i11",
+          "p3_i3",
+          "p3_i4",
+          "p3_i5",
+          "p3_i7",
+          "p3_i8",
+          "p3_i10"
+        ],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": true,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [
+          {
+            "objectId": "p3_i11",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 37.5,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i2",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 68.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i3",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 102,
+              "width": 60,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0024305555555555556,
+            "aspectRatio": 2.857142857142857,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.0024305555555555556
+            },
+            "mediaGeometry": null,
+            "textPreview": "02",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i4",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 142.5,
+              "width": 348.75,
+              "height": 131.25,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.08829752604166667,
+            "aspectRatio": 2.657142857142857,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.08829752604166667
+            },
+            "mediaGeometry": null,
+            "textPreview": "A clear point of view",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i5",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 306,
+              "width": 292.5,
+              "height": 78.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.04443359375,
+            "aspectRatio": 3.7142857142857144,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.04443359375
+            },
+            "mediaGeometry": null,
+            "textPreview": "Keep the headline direct. Use the right column for the explanation, evidence, or context.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i6",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 453.75,
+              "y": 102,
+              "width": 0.75,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0000010850694444444444,
+            "aspectRatio": 1,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0000010850694444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i7",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 502.5,
+              "y": 132.75,
+              "width": 348.75,
+              "height": 99,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0666015625,
+            "aspectRatio": 3.522727272727273,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "top",
+              "classification": "right-top",
+              "areaRatio": 0.0666015625
+            },
+            "mediaGeometry": null,
+            "textPreview": "One concise paragraph can explain the problem, the decision, and why it matters to an audience.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i8",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 502.5,
+              "y": 285.75,
+              "width": 324,
+              "height": 55.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0346875,
+            "aspectRatio": 5.837837837837838,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "middle",
+              "classification": "right-middle",
+              "areaRatio": 0.0346875
+            },
+            "mediaGeometry": null,
+            "textPreview": "Support the main message with one concrete fact, quote, or short observation.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i9",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 502.5,
+              "y": 368.25,
+              "width": 313.5,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.00045355902777777777,
+            "aspectRatio": 418,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.00045355902777777777
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p3_i10",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 502.5,
+              "y": 382.5,
+              "width": 180,
+              "height": 13.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0046875,
+            "aspectRatio": 13.333333333333334,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.0046875
+            },
+            "mediaGeometry": null,
+            "textPreview": "SOURCE / CONTEXT",
+            "mediaIdentity": null
+          }
+        ],
+        "contentBearingObjectIds": [
+          "p3_i11",
+          "p3_i3",
+          "p3_i4",
+          "p3_i5",
+          "p3_i7",
+          "p3_i8",
+          "p3_i10"
+        ],
+        "slideLocalContentObjectIds": [
+          "p3_i11",
+          "p3_i3",
+          "p3_i4",
+          "p3_i5",
+          "p3_i7",
+          "p3_i8",
+          "p3_i10"
+        ],
+        "slideLocalDecorationObjectIds": [
+          "p3_i2",
+          "p3_i6",
+          "p3_i9"
+        ]
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    },
+    {
+      "slideId": "p4",
+      "index": 3,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": "Arka Technology",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1",
+              "rgbColor": {
+                "red": 0.654902,
+                "green": 0.73333335,
+                "blue": 0.7529412
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [
+          "p4_i17",
+          "p4_i3",
+          "p4_i4",
+          "p4_i6",
+          "p4_i7",
+          "p4_i8",
+          "p4_i10",
+          "p4_i11",
+          "p4_i12",
+          "p4_i14",
+          "p4_i15",
+          "p4_i16"
+        ],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": true,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [
+          {
+            "objectId": "p4_i17",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 37.5,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i2",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 68.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i3",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 101.25,
+              "width": 60,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0024305555555555556,
+            "aspectRatio": 2.857142857142857,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.0024305555555555556
+            },
+            "mediaGeometry": null,
+            "textPreview": "03",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i4",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 142.5,
+              "width": 442.50000000000006,
+              "height": 52.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.04481336805555556,
+            "aspectRatio": 8.428571428571429,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.04481336805555556
+            },
+            "mediaGeometry": null,
+            "textPreview": "Proof points",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i5",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 236.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "middle",
+              "classification": "center-middle",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i6",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 263.25,
+              "width": 86.25,
+              "height": 55.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.009233940972222222,
+            "aspectRatio": 1.554054054054054,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "middle",
+              "classification": "left-middle",
+              "areaRatio": 0.009233940972222222
+            },
+            "mediaGeometry": null,
+            "textPreview": "A",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i7",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 326.25,
+              "width": 195,
+              "height": 19.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.007335069444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.007335069444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Primary outcome",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i8",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 352.5,
+              "width": 206.25,
+              "height": 45,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.017903645833333332,
+            "aspectRatio": 4.583333333333333,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.017903645833333332
+            },
+            "mediaGeometry": null,
+            "textPreview": "Use a meaningful result or metric.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i9",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 341.25,
+              "y": 257.25,
+              "width": 0.75,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0000010850694444444444,
+            "aspectRatio": 1,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "middle",
+              "classification": "left-middle",
+              "areaRatio": 0.0000010850694444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i10",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 387,
+              "y": 263.25,
+              "width": 86.25,
+              "height": 55.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.009233940972222222,
+            "aspectRatio": 1.554054054054054,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "middle",
+              "classification": "center-middle",
+              "areaRatio": 0.009233940972222222
+            },
+            "mediaGeometry": null,
+            "textPreview": "B",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i11",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 387,
+              "y": 326.25,
+              "width": 202.5,
+              "height": 19.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0076171875,
+            "aspectRatio": 10.384615384615385,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "bottom",
+              "classification": "center-bottom",
+              "areaRatio": 0.0076171875
+            },
+            "mediaGeometry": null,
+            "textPreview": "Operational shift",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i12",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 387,
+              "y": 352.5,
+              "width": 206.25,
+              "height": 45,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.017903645833333332,
+            "aspectRatio": 4.583333333333333,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "bottom",
+              "classification": "center-bottom",
+              "areaRatio": 0.017903645833333332
+            },
+            "mediaGeometry": null,
+            "textPreview": "Explain what changed in practice.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i13",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 659.25,
+              "y": 257.25,
+              "width": 0.75,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0000010850694444444444,
+            "aspectRatio": 1,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "middle",
+              "classification": "right-middle",
+              "areaRatio": 0.0000010850694444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i14",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 705,
+              "y": 263.25,
+              "width": 86.25,
+              "height": 55.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.009233940972222222,
+            "aspectRatio": 1.554054054054054,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "middle",
+              "classification": "right-middle",
+              "areaRatio": 0.009233940972222222
+            },
+            "mediaGeometry": null,
+            "textPreview": "C",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i15",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 705,
+              "y": 326.25,
+              "width": 176.25,
+              "height": 19.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.006629774305555555,
+            "aspectRatio": 9.038461538461538,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.006629774305555555
+            },
+            "mediaGeometry": null,
+            "textPreview": "Customer signal",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p4_i16",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 705,
+              "y": 352.5,
+              "width": 176.25,
+              "height": 45,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.015299479166666666,
+            "aspectRatio": 3.9166666666666665,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.015299479166666666
+            },
+            "mediaGeometry": null,
+            "textPreview": "Add a quote or proof point.",
+            "mediaIdentity": null
+          }
+        ],
+        "contentBearingObjectIds": [
+          "p4_i17",
+          "p4_i3",
+          "p4_i4",
+          "p4_i6",
+          "p4_i7",
+          "p4_i8",
+          "p4_i10",
+          "p4_i11",
+          "p4_i12",
+          "p4_i14",
+          "p4_i15",
+          "p4_i16"
+        ],
+        "slideLocalContentObjectIds": [
+          "p4_i17",
+          "p4_i3",
+          "p4_i4",
+          "p4_i6",
+          "p4_i7",
+          "p4_i8",
+          "p4_i10",
+          "p4_i11",
+          "p4_i12",
+          "p4_i14",
+          "p4_i15",
+          "p4_i16"
+        ],
+        "slideLocalDecorationObjectIds": [
+          "p4_i2",
+          "p4_i5",
+          "p4_i9",
+          "p4_i13"
+        ]
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    },
+    {
+      "slideId": "p5",
+      "index": 4,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": "Arka Technology",
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1",
+              "rgbColor": {}
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [
+          "p5_i2",
+          "p5_i4",
+          "p5_i5",
+          "p5_i6"
+        ],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": true,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [
+          {
+            "objectId": "p5_i7",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 0,
+              "y": 0,
+              "width": 123.00000000000001,
+              "height": 540,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.12812500000000002,
+            "aspectRatio": 0.2277777777777778,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "middle",
+              "classification": "vertical-band",
+              "areaRatio": 0.12812500000000002
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p5_i2",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 54,
+              "y": 37.5,
+              "width": 210,
+              "height": 21,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.008506944444444444,
+            "aspectRatio": 10,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "top",
+              "classification": "left-top",
+              "areaRatio": 0.008506944444444444
+            },
+            "mediaGeometry": null,
+            "textPreview": "Arka Technology",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p5_i3",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-decoration",
+            "contentBearing": false,
+            "boundsPt": {
+              "x": 54,
+              "y": 68.25,
+              "width": 852,
+              "height": 0.75,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.0012326388888888888,
+            "aspectRatio": 1136,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "top",
+              "classification": "center-top",
+              "areaRatio": 0.0012326388888888888
+            },
+            "mediaGeometry": null,
+            "textPreview": null,
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p5_i4",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 161.25,
+              "y": 155.25,
+              "width": 622.5,
+              "height": 150,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.1801215277777778,
+            "aspectRatio": 4.15,
+            "panel": {
+              "horizontal": "center",
+              "vertical": "middle",
+              "classification": "center-middle",
+              "areaRatio": 0.1801215277777778
+            },
+            "mediaGeometry": null,
+            "textPreview": "Make operations flow.",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p5_i5",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 161.25,
+              "y": 420.75,
+              "width": 270,
+              "height": 22.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.01171875,
+            "aspectRatio": 12,
+            "panel": {
+              "horizontal": "left",
+              "vertical": "bottom",
+              "classification": "left-bottom",
+              "areaRatio": 0.01171875
+            },
+            "mediaGeometry": null,
+            "textPreview": "build@arkaflow.co",
+            "mediaIdentity": null
+          },
+          {
+            "objectId": "p5_i6",
+            "kind": "shape",
+            "placeholder": null,
+            "classification": "slide-local-content",
+            "contentBearing": true,
+            "boundsPt": {
+              "x": 701.25,
+              "y": 420.75,
+              "width": 204.75,
+              "height": 22.5,
+              "rotatedOrSkewed": false
+            },
+            "areaRatio": 0.00888671875,
+            "aspectRatio": 9.1,
+            "panel": {
+              "horizontal": "right",
+              "vertical": "bottom",
+              "classification": "right-bottom",
+              "areaRatio": 0.00888671875
+            },
+            "mediaGeometry": null,
+            "textPreview": "arkaflow.co",
+            "mediaIdentity": null
+          }
+        ],
+        "contentBearingObjectIds": [
+          "p5_i2",
+          "p5_i4",
+          "p5_i5",
+          "p5_i6"
+        ],
+        "slideLocalContentObjectIds": [
+          "p5_i2",
+          "p5_i4",
+          "p5_i5",
+          "p5_i6"
+        ],
+        "slideLocalDecorationObjectIds": [
+          "p5_i7",
+          "p5_i3"
+        ]
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    },
+    {
+      "slideId": "h5c1012695bd42155_0_0",
+      "index": 5,
+      "layoutId": "p7",
+      "masterId": "p6",
+      "isSkipped": false,
+      "titlePreview": null,
+      "effectivePageProperties": {
+        "pageBackgroundFill": {
+          "solidFill": {
+            "color": {
+              "themeColor": "LIGHT1"
+            },
+            "alpha": 1
+          }
+        },
+        "colorScheme": {
+          "colors": [
+            {
+              "type": "DARK1",
+              "color": {}
+            },
+            {
+              "type": "LIGHT1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "DARK2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            },
+            {
+              "type": "LIGHT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "ACCENT1",
+              "color": {
+                "red": 0.08235294,
+                "green": 0.3764706,
+                "blue": 0.50980395
+              }
+            },
+            {
+              "type": "ACCENT2",
+              "color": {
+                "red": 0.9137255,
+                "green": 0.44313726,
+                "blue": 0.19607843
+              }
+            },
+            {
+              "type": "ACCENT3",
+              "color": {
+                "red": 0.09803922,
+                "green": 0.41960785,
+                "blue": 0.14117648
+              }
+            },
+            {
+              "type": "ACCENT4",
+              "color": {
+                "red": 0.05882353,
+                "green": 0.61960787,
+                "blue": 0.8352941
+              }
+            },
+            {
+              "type": "ACCENT5",
+              "color": {
+                "red": 0.627451,
+                "green": 0.16862746,
+                "blue": 0.5764706
+              }
+            },
+            {
+              "type": "ACCENT6",
+              "color": {
+                "red": 0.30588236,
+                "green": 0.654902,
+                "blue": 0.18039216
+              }
+            },
+            {
+              "type": "HYPERLINK",
+              "color": {
+                "red": 0.27450982,
+                "green": 0.47058824,
+                "blue": 0.5254902
+              }
+            },
+            {
+              "type": "FOLLOWED_HYPERLINK",
+              "color": {
+                "red": 0.5882353,
+                "green": 0.3764706,
+                "blue": 0.49019608
+              }
+            },
+            {
+              "type": "TEXT1",
+              "color": {}
+            },
+            {
+              "type": "BACKGROUND1",
+              "color": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            {
+              "type": "TEXT2",
+              "color": {
+                "red": 0.9098039,
+                "green": 0.9098039,
+                "blue": 0.9098039
+              }
+            },
+            {
+              "type": "BACKGROUND2",
+              "color": {
+                "red": 0.05490196,
+                "green": 0.15686275,
+                "blue": 0.25490198
+              }
+            }
+          ]
+        }
+      },
+      "placeholderLineage": [],
+      "effectiveContent": {
+        "directContentObjectIds": [],
+        "inheritedVisualObjectIds": [],
+        "hasDirectContent": false,
+        "hasInheritedVisual": false
+      },
+      "localComposition": {
+        "objects": [],
+        "contentBearingObjectIds": [],
+        "slideLocalContentObjectIds": [],
+        "slideLocalDecorationObjectIds": []
+      },
+      "mediaSignature": {
+        "mediaObjectCount": 0,
+        "occupiedAreaRatio": 0,
+        "dominantObjectId": null,
+        "dominantAspectRatio": null,
+        "dominantAreaRatio": null,
+        "dominantPanel": null
+      },
+      "protectedRegions": [],
+      "attentionReasons": []
+    }
+  ],
+  "placeholders": {
+    "p10_i2": {
+      "objectId": "p10_i2",
+      "pageId": "p10",
+      "pageKind": "layout",
+      "type": "BODY",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p10_i2"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 150,
+        "width": 852,
+        "height": 336.00000000000006,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 28,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 24,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 20,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 28,
+        "1": 24,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p10_i3": {
+      "objectId": "p10_i3",
+      "pageId": "p10",
+      "pageKind": "layout",
+      "type": "TITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p10_i3"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 42,
+        "width": 852,
+        "height": 66,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 44,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 44,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p11_i2": {
+      "objectId": "p11_i2",
+      "pageId": "p11",
+      "pageKind": "layout",
+      "type": "BODY",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p11_i2"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 150,
+        "width": 396,
+        "height": 336.00000000000006,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 28,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 24,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 20,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 28,
+        "1": 24,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p11_i3": {
+      "objectId": "p11_i3",
+      "pageId": "p11",
+      "pageKind": "layout",
+      "type": "BODY",
+      "index": 1,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p11_i3"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 510,
+        "y": 150,
+        "width": 396,
+        "height": 336.00000000000006,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 28,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 24,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 20,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 28,
+        "1": 24,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p11_i4": {
+      "objectId": "p11_i4",
+      "pageId": "p11",
+      "pageKind": "layout",
+      "type": "TITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p11_i4"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 42,
+        "width": 852,
+        "height": 66,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 44,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 44,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p12_i2": {
+      "objectId": "p12_i2",
+      "pageId": "p12",
+      "pageKind": "layout",
+      "type": "BODY",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p12_i2"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 150,
+        "width": 396,
+        "height": 336.00000000000006,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 28,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 24,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 20,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 28,
+        "1": 24,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p12_i3": {
+      "objectId": "p12_i3",
+      "pageId": "p12",
+      "pageKind": "layout",
+      "type": "TITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p12_i3"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 54,
+        "y": 42,
+        "width": 852,
+        "height": 66,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "TOP",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 44,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 44,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p8_i2": {
+      "objectId": "p8_i2",
+      "pageId": "p8",
+      "pageKind": "layout",
+      "type": "SUBTITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p8_i2"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 144,
+        "y": 297,
+        "width": 672.0000000000001,
+        "height": 60,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "MIDDLE",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 28,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 24,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 20,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 28,
+        "1": 24,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p8_i3": {
+      "objectId": "p8_i3",
+      "pageId": "p8",
+      "pageKind": "layout",
+      "type": "TITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p8_i3"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 96,
+        "y": 204,
+        "width": 768,
+        "height": 78,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "MIDDLE",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 44,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 44,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    },
+    "p9_i2": {
+      "objectId": "p9_i2",
+      "pageId": "p9",
+      "pageKind": "layout",
+      "type": "TITLE",
+      "index": 0,
+      "parentObjectId": null,
+      "missingParentObjectId": null,
+      "lineage": [
+        "p9_i2"
+      ],
+      "cycle": false,
+      "boundsPt": {
+        "x": 96,
+        "y": 225,
+        "width": 768,
+        "height": 90,
+        "rotatedOrSkewed": false
+      },
+      "effectiveShapeProperties": {
+        "shapeBackgroundFill": {
+          "propertyState": "NOT_RENDERED",
+          "solidFill": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            },
+            "alpha": 1
+          }
+        },
+        "outline": {
+          "outlineFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {}
+              },
+              "alpha": 1
+            }
+          },
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          },
+          "dashStyle": "SOLID",
+          "propertyState": "NOT_RENDERED"
+        },
+        "shadow": {
+          "type": "OUTER",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "alignment": "BOTTOM_LEFT",
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "alpha": 1,
+          "rotateWithShape": false,
+          "propertyState": "NOT_RENDERED"
+        },
+        "contentAlignment": "MIDDLE",
+        "autofit": {
+          "autofitType": "TEXT_AUTOFIT",
+          "fontScale": 1
+        }
+      },
+      "effectiveTextStylesByNesting": {
+        "0": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "themeColor": "DARK1"
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 44,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "1": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "2": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "3": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "4": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "5": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "6": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "7": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        },
+        "8": {
+          "backgroundColor": {},
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {}
+            }
+          },
+          "bold": false,
+          "italic": false,
+          "fontFamily": "Arial",
+          "fontSize": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "baselineOffset": "NONE",
+          "smallCaps": false,
+          "strikethrough": false,
+          "underline": false,
+          "weightedFontFamily": {
+            "fontFamily": "Arial",
+            "weight": 400
+          }
+        }
+      },
+      "renderedFontSizePtByNesting": {
+        "0": 44,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 18,
+        "5": 18,
+        "6": 18,
+        "7": 18,
+        "8": 18
+      }
+    }
+  },
+  "source": {
+    "presentation": {
+      "id": "1a8kE9vU97vsc2hdBGIQzkQGWBSSxI5ta34f4NOTs5CU",
+      "title": "Arka Technology — Presentation Theme",
+      "revisionId": "o-z6cL_Y-MA-ag",
+      "locale": "en-US",
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "slideCount": 6,
+      "slideIds": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "h5c1012695bd42155_0_0"
+      ]
+    },
+    "snapshotSha256": "500afa72ca12bb84194e57b164d6fde507022e265d8a4f651582ae96fc5c2481"
+  }
+}

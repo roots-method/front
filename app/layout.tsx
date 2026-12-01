@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Albert_Sans, Inter } from "next/font/google";
+import { Instrument_Sans, Inter } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PrivacyModal from "@/components/PrivacyModal";
@@ -10,11 +10,10 @@ import "@/styles/index.css";
 import "@/styles/case-ledger.css";
 import "@/styles/warm-intelligence.css";
 
-// Albert Sans is the public website type system. Inter is scoped to CPQ.
-const albertSans = Albert_Sans({
+// Instrument Sans is the public website type system. Inter is scoped to CPQ.
+const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-albert-sans",
+  variable: "--font-instrument-sans",
   display: "swap",
 });
 
@@ -63,7 +62,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: [{ url: "/assets/arka-social-card.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
+    images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -71,7 +70,7 @@ export const metadata: Metadata = {
     creator: "@_jazoo",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: ["/assets/arka-social-card.png"],
+    images: ["/assets/arka-social-card-v2.png"],
   },
 };
 
@@ -86,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     // this element before React hydrates, and that difference is intended.
     <html
       lang="en"
-      className={`${albertSans.variable} ${inter.variable}`}
+      className={`${instrumentSans.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
       <head>

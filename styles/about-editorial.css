@@ -1,12 +1,12 @@
 body:has(.about-editorial) { --about-canvas:#f1f1f1; --about-surface:#a7bbc0; --about-ink:#000; --about-night:#090909; background:var(--about-canvas); }
 body:has(.about-editorial) .site-shell { width:min(100%,1600px); padding:0; }
-body:has(.about-editorial) .nav { position:relative; z-index:10; margin:0; padding:1rem clamp(1.25rem,5vw,5rem); border-color:var(--about-ink); background:var(--about-canvas); font-family:var(--font-urbanist),sans-serif; }
+body:has(.about-editorial) .nav { position:relative; z-index:10; margin:0; padding:1rem clamp(1.25rem,5vw,5rem); border-color:var(--about-ink); background:var(--about-canvas); font-family:var(--font); }
 body:has(.about-editorial) .nav--scrolled { background:var(--about-canvas); box-shadow:none; }
 body:has(.about-editorial) .brand__name,body:has(.about-editorial) .nav__link,body:has(.about-editorial) .nav__link:hover,body:has(.about-editorial) .nav__link:focus-visible { color:var(--about-ink); }
 body:has(.about-editorial) .nav__link { font-size:.78rem; font-weight:600; text-transform:uppercase; }
 body:has(.about-editorial) .btn--nav { border-radius:0; background:var(--about-ink); color:var(--about-canvas); box-shadow:none; }
-body:has(.about-editorial) .site-footer { margin:0; padding:clamp(3rem,6vw,5rem) clamp(1.25rem,5vw,5rem) 1.5rem; border:0; background:var(--about-canvas); font-family:var(--font-urbanist),sans-serif; }
-.about-editorial { overflow:hidden; background:var(--about-canvas); color:var(--about-ink); font-family:var(--font-urbanist),sans-serif; }
+body:has(.about-editorial) .site-footer { margin:0; padding:clamp(3rem,6vw,5rem) clamp(1.25rem,5vw,5rem) 1.5rem; border:0; background:var(--about-canvas); font-family:var(--font); }
+.about-editorial { overflow:hidden; background:var(--about-canvas); color:var(--about-ink); font-family:var(--font); }
 .about-editorial h1,.about-editorial h2,.about-editorial h3,.about-editorial p,.about-editorial a,.about-editorial span { font-family:inherit; }
 .about-editorial__eyebrow { margin:0; font-size:.7rem; font-weight:700; text-transform:uppercase; }
 .about-editorial__hero { display:grid; grid-template-columns:minmax(0,1.04fr) minmax(330px,.96fr); min-height:39rem; border-bottom:1px solid var(--about-ink); }
