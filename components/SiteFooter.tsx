@@ -16,7 +16,7 @@ export default function SiteFooter() {
             <span className="site-footer__mark">
               <img
                 className="site-footer__logo"
-                src="/assets/arka-flow-mark.svg"
+                src="/assets/arka-relay-outline-white.svg"
                 alt=""
                 width={32}
                 height={32}

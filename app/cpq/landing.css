@@ -54,8 +54,9 @@
 #cpq-landing .cpql-integration p{font-size:13px;color:#5b685f}
 #cpq-landing .cpql-closing{padding:45px 5%;background:#c8d2cc;display:flex;justify-content:space-between;align-items:center;gap:25px}
 #cpq-landing .cpql-closing p{margin-top:12px}
-#cpq-landing footer{padding:25px 5%;display:flex;justify-content:space-between;font-size:11px;color:#68736b}
-#cpq-landing .cpql-notice{padding:10px 5%;font-size:11px;background:#ece9e1;color:#5b685f}
+#cpq-landing .cpql-footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:16px 5%; background:#10201c; color:#f8f5ef; }
+#cpq-landing .cpql-hero > .cpql-notice { margin:12px auto 0; font-size:12px; }
+#cpq-landing .cpql-action:disabled { cursor:not-allowed; background:#50635a; }
 @media(max-width:650px){#cpq-landing .cpql-navlinks a:nth-child(-n+3){display:none}#cpq-landing .cpql-hero{padding-top:40px}#cpq-landing h1{letter-spacing:-1.3px}#cpq-landing .cpql-mock{grid-template-columns:1fr}#cpq-landing .cpql-side{display:none}#cpq-landing .cpql-workspace{padding:14px}#cpq-landing .cpql-quotegrid,#cpq-landing .cpql-features,#cpq-landing .cpql-journey,#cpq-landing .cpql-integrations{grid-template-columns:1fr}#cpq-landing .cpql-sectionhead,#cpq-landing .cpql-closing{align-items:start;flex-direction:column}#cpq-landing .cpql-strip{flex-wrap:wrap}#cpq-landing .cpql-section{padding-block:38px}}
 
 body:has(#cpq-landing) .site-shell {width:100%;max-width:none;padding:0}
@@ -64,9 +65,11 @@ body:has(#cpq-landing) .site-shell > .nav, body:has(#cpq-landing) .site-shell > 
 #cpq-landing h1 {color:#14231f;font-weight:500}
 #cpq-landing .cpql-topline h2 {font-size:17px;letter-spacing:-.3px}
 #cpq-landing .cpql-logo {display:flex;align-items:center;gap:10px}
-#cpq-landing .cpql-logo img {width:30px;height:34px;object-fit:contain}
+#cpq-landing .cpql-logo img {width:30px;height:24px;object-fit:contain}
 #cpq-landing .cpql-logo > span {color:#14231f}
 #cpq-landing .cpql-logo > span > span {color:var(--accent)}
+#cpq-landing .cpql-footer .cpql-logo > span {color:#f8f5ef}
+#cpq-landing .cpql-footer .cpql-logo > span > span {color:#c8d2cc}
 #cpq-landing meter {display:block;width:100%;height:9px;margin:10px 0;accent-color:#7e9d84}
 #cpq-landing .cpql-architecture-link {display:inline-block;margin-top:20px;color:#f8f5ef}
 #cpq-landing .cpql-action {white-space:nowrap}
@@ -87,9 +90,10 @@ body:has(#cpq-landing) .site-shell > .nav, body:has(#cpq-landing) .site-shell > 
 #cpq-landing .cpql-sectionhead > p { justify-self:end; }
 #cpq-landing .cpql-costrow > :last-child { white-space:nowrap; }
 #cpq-landing .cpql-topline { flex-wrap:wrap; }
-#cpq-landing footer { flex-wrap:wrap; gap:1rem; }
 @media(max-width:760px) {
   #cpq-landing .cpql-sectionhead { grid-template-columns:1fr; gap:1.25rem; }
   #cpq-landing .cpql-sectionhead > p { justify-self:start; }
   #cpq-landing .cpql-quotegrid { grid-template-columns:1fr; }
 }
+
+#cpq-landing .cpql-hero > .cpql-pricing-pillars { max-width:760px; margin:0 auto 32px; font-size:13px; color:#526059; line-height:1.7; text-wrap:balance; }

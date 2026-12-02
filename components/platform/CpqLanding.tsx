@@ -9,14 +9,20 @@ export default function CpqLanding() {
   const offer = new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(recommended);
   return <div id="cpq-landing">
     <nav className="cpq-nav" aria-label="CPQ navigation">
-      <Link className="cpql-logo" href="/cpq"><img src="/assets/arka-logo-mark.png" alt=""/><span>Arka<span> / </span>CPQ</span></Link>
-      <div className="cpql-navlinks"><a href="#capabilities">Capabilities</a><a href="#workflow">How it works</a><a href="#integrations">Integrations</a><Link className="cpql-action" href="/cpq/platform">Explore demo ↗</Link></div>
+      <Link className="cpql-logo" href="/cpq"><img src="/assets/arka-relay-outline-black.svg" alt="" width="30" height="24" /><span>Arka<span> / </span>CPQ</span></Link>
+      <div className="cpql-navlinks">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#workflow">How it works</a>
+        <a href="#integrations">Integrations</a>
+        <button className="cpql-action" type="button" disabled title="CPQ sign-in is not available yet">Login</button>
+      </div>
     </nav>
     <section className="cpql-hero">
       <div className="cpql-eyebrow">CPQ for manufacturing teams</div>
-      <h1>Quote with your factory’s<br className="cpql-desktop-break"/> capacity in view.</h1>
-      <p>Bring costs, production workload and buyer context together. Build a competitive offer with a dispatch estimate you can explain.</p>
+      <h1>Turn every inquiry into a capacity-aware quote.</h1>
+      <p>Bring costs, production workload, and market price changes together to recommend a competitive price and realistic delivery estimate.</p>
       <div className="cpql-actions"><Link className="cpql-action cpql-warm" href="/contact">Request a demo ↗</Link><a href="#workflow">See how it works ↓</a></div>
+      <p className="cpql-pricing-pillars">Cost-based floor · Capacity-aware pricing · Market benchmark comparison</p>
       <div className="cpql-mock" aria-label="Interactive illustrative quotation">
         <aside className="cpql-side" aria-label="Demo dashboard preview"><b>Manufacturing CPQ</b>{["Overview","Inquiries","Quotes","Orders","Revenue","Reports"].map(item=><span className={item==="Quotes"?"cpql-sel":""} key={item}>{item}</span>)}</aside>
         <div className="cpql-workspace">
@@ -38,6 +44,7 @@ export default function CpqLanding() {
           </div>
         </div>
       </div>
+      <p className="cpql-notice">Quote values and capacity are illustrative.</p>
     </section>
     <div className="cpql-strip"><span>Built for manufacturing MSMEs</span><span>Transparent pricing rules</span><span>Capacity in every decision</span><span>Human approval</span></div>
     <section className="cpql-section" id="capabilities">
@@ -66,7 +73,12 @@ export default function CpqLanding() {
         <article className="cpql-integration"><h3>Tally &amp; accounting</h3><p>Customer records, purchase costs, invoices and receipts.</p><small className="cpql-muted">Proposed integration</small></article></div>
     </section>
     <section className="cpql-closing"><div><h2>Bring one real quotation.</h2><p>Walk through its cost, capacity and commercial decisions with Arka.</p></div><Link className="cpql-action" href="/contact">Request a demo ↗</Link></section>
-    <footer><Link href="/">Arka · Manufacturing CPQ</Link><Link href="/cpq/platform">Explore the working prototype ↗</Link></footer>
-    <div className="cpql-notice">Product prototype · Quote values and capacity shown here are illustrative.</div>
+    <footer className="cpql-footer">
+      <Link className="cpql-logo" href="/" aria-label="Arka home">
+        <img src="/assets/arka-relay-outline-white.svg" alt="" width="30" height="24" />
+        <span>Arka<span> / </span>CPQ</span>
+      </Link>
+      <button className="cpql-action" type="button" disabled title="CPQ sign-in is not available yet">Login</button>
+    </footer>
   </div>;
 }

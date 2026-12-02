@@ -53,7 +53,10 @@ export const metadata: Metadata = {
     "max-video-preview": -1,
   },
   icons: {
-    icon: [{ url: "/assets/arka-flow-mark.svg", type: "image/svg+xml" }],
+    icon: [
+      { url: "/assets/arka-relay-outline-black.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/assets/arka-relay-outline-white.svg", type: "image/svg+xml", sizes: "any", media: "(prefers-color-scheme: dark)" },
+    ],
   },
   openGraph: {
     type: "website",

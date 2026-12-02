@@ -41,7 +41,7 @@ export default function SiteJsonLd() {
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
-          url: `${SITE_URL}/assets/arka-flow-mark.svg`,
+          url: `${SITE_URL}/assets/arka-relay-outline-black.svg`,
         },
         sameAs: [SOCIAL.linkedin.split("?")[0], SOCIAL.x],
         description:
