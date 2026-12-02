@@ -3,7 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 
-export default function CpqLanding() {
+type WorkbookGlance = {
+  booked: number;
+  won: number;
+  monthly: { month: string; amount: number }[];
+  orders: { id: string; customer: string; status: string; amount: number }[];
+};
+const rupees = (amount: number) => new Intl.NumberFormat("en-IN", { style:"currency", currency:"INR", maximumFractionDigits:0 }).format(amount);
+
+export default function CpqLanding({ workbook }: { workbook: WorkbookGlance }) {
   const [margin,setMargin] = useState(15);
   const recommended = Math.max(192166.75,205892.94/(1-margin/100));
   const offer = new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(recommended);
@@ -65,7 +73,25 @@ export default function CpqLanding() {
         ["Approve and quote","A versioned offer with clear assumptions and terms."],
         ["Confirm and update","Recheck availability and reserve the accepted work."],
       ].map(([title,body])=><div className="cpql-flowitem" key={title}><span aria-hidden="true">↳</span><div>{title}<small>{body}</small></div></div>)}
-      <Link className="cpql-architecture-link" href="/cpq/platform/architecture">Explore platform architecture ↗</Link></div>
+      </div>
+    </section>
+    <section className="cpql-section cpql-orders" id="orders">
+      <div className="cpql-sectionhead"><div><div className="cpql-eyebrow">After the win</div><h2>Turn the accepted quote<br/>into an order.</h2></div><p>Carry the agreed price and delivery commitment forward. Keep sales and production working from the same order record.</p></div>
+      <ol className="cpql-order-stages" aria-label="Order lifecycle">
+        {[["Confirmed", "Recheck capacity and reserve the accepted work."], ["In production", "Track the order as work moves through the factory."], ["Ready", "Confirm completion before dispatch."], ["Dispatched", "Record shipment and keep the delivery history."]].map(([title, detail], index) => <li key={title}><span className="cpql-stage-number">0{index + 1}</span><h3>{title}</h3><p>{detail}</p></li>)}
+      </ol>
+      <div className="cpql-order-register"><div className="cpql-register-head"><h3>A shared order register</h3><span className="cpql-tag">Workbook examples</span></div>
+        <div className="cpql-table-scroll"><table><caption className="cpql-muted">Sample won quotes carried into orders. Values before GST.</caption><thead><tr><th scope="col">Order</th><th scope="col">Customer</th><th scope="col">Status</th><th scope="col">Order value</th></tr></thead><tbody>{workbook.orders.map(order => <tr key={order.id}><td>{order.id}</td><td>{order.customer}</td><td><span className="cpql-tag">{order.status}</span></td><td>{rupees(order.amount)}</td></tr>)}</tbody></table></div>
+      </div>
+    </section>
+    <section className="cpql-section cpql-revenue" id="revenue">
+      <div className="cpql-sectionhead"><div><div className="cpql-eyebrow">Revenue at a glance</div><h2>See what your<br/>workbook is winning.</h2></div><p>Bring won quotes into a clear view of booked value, order size, and monthly momentum. Start with the records you already maintain.</p></div>
+      <div className="cpql-revenue-grid"><div className="cpql-revenue-metrics">
+        <div><span>Booked order value</span><strong>{rupees(workbook.booked)}</strong><small>Won quotes, before GST</small></div>
+        <div><span>Won orders</span><strong>{workbook.won}</strong><small>From the demo quote register</small></div>
+        <div><span>Average order value</span><strong>{rupees(workbook.won ? workbook.booked / workbook.won : 0)}</strong><small>Booked value ÷ won orders</small></div>
+      </div><div className="cpql-revenue-trend"><h3>Monthly booked value</h3><ul aria-label="Booked revenue by quote month">{workbook.monthly.map(row => <li key={row.month}><div><span>{row.month}</span><b>{rupees(row.amount)}</b></div><div className="cpql-revenue-track" aria-hidden="true"><span style={{width:`${row.amount / Math.max(1, ...workbook.monthly.map(item => item.amount)) * 100}%`}}/></div></li>)}</ul></div></div>
+      <p className="cpql-data-note">Assumed Approcool workbook data · Snapshot 18 Nov 2026 · Booked value is not cash collected or recognized accounting revenue. Collections require accounting data.</p>
     </section>
     <section className="cpql-section" id="integrations">
       <div className="cpql-sectionhead"><h2>Bring your operating<br/>data together.</h2><p>Start with your spreadsheets. Plan the connections around the systems your business already uses.</p></div>
