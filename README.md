@@ -60,9 +60,10 @@ If a change appears not to have applied, hard-reload (`Cmd+Shift+R`) before debu
 
 ## Typography
 
-The site uses self-hosted `next/font` assets: DM Sans for headings, hero copy, and
-subheadings; Nunito Sans for paragraphs and other normal text. Both are loaded in
-[`app/layout.tsx`](app/layout.tsx) and exposed through `--font-heading` and `--font`.
+The public site and CPQ landing use Instrument Sans; the CPQ workspace uses Inter.
+Both variable WOFF2 files are stored in `public/fonts` and loaded with `next/font/local`
+in `app/layout.tsx`. Builds do not download fonts from Google. Font licenses are
+stored alongside each font. See `public/fonts/README.md`.
 
 ## Icons
 

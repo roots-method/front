@@ -54,8 +54,9 @@
 #cpq-landing .cpql-integration p{font-size:13px;color:#5b685f}
 #cpq-landing .cpql-closing{padding:45px 5%;background:#c8d2cc;display:flex;justify-content:space-between;align-items:center;gap:25px}
 #cpq-landing .cpql-closing p{margin-top:12px}
-#cpq-landing footer{padding:25px 5%;display:flex;justify-content:space-between;font-size:11px;color:#68736b}
-#cpq-landing .cpql-notice{padding:10px 5%;font-size:11px;background:#ece9e1;color:#5b685f}
+#cpq-landing .cpql-footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:16px 5%; background:#10201c; color:#f8f5ef; }
+#cpq-landing .cpql-hero > .cpql-notice { margin:12px auto 0; font-size:12px; }
+#cpq-landing .cpql-action:disabled { cursor:not-allowed; background:#50635a; }
 @media(max-width:650px){#cpq-landing .cpql-navlinks a:nth-child(-n+3){display:none}#cpq-landing .cpql-hero{padding-top:40px}#cpq-landing h1{letter-spacing:-1.3px}#cpq-landing .cpql-mock{grid-template-columns:1fr}#cpq-landing .cpql-side{display:none}#cpq-landing .cpql-workspace{padding:14px}#cpq-landing .cpql-quotegrid,#cpq-landing .cpql-features,#cpq-landing .cpql-journey,#cpq-landing .cpql-integrations{grid-template-columns:1fr}#cpq-landing .cpql-sectionhead,#cpq-landing .cpql-closing{align-items:start;flex-direction:column}#cpq-landing .cpql-strip{flex-wrap:wrap}#cpq-landing .cpql-section{padding-block:38px}}
 
 body:has(#cpq-landing) .site-shell {width:100%;max-width:none;padding:0}
@@ -64,9 +65,11 @@ body:has(#cpq-landing) .site-shell > .nav, body:has(#cpq-landing) .site-shell > 
 #cpq-landing h1 {color:#14231f;font-weight:500}
 #cpq-landing .cpql-topline h2 {font-size:17px;letter-spacing:-.3px}
 #cpq-landing .cpql-logo {display:flex;align-items:center;gap:10px}
-#cpq-landing .cpql-logo img {width:30px;height:34px;object-fit:contain}
+#cpq-landing .cpql-logo img {width:30px;height:24px;object-fit:contain}
 #cpq-landing .cpql-logo > span {color:#14231f}
 #cpq-landing .cpql-logo > span > span {color:var(--accent)}
+#cpq-landing .cpql-footer .cpql-logo > span {color:#f8f5ef}
+#cpq-landing .cpql-footer .cpql-logo > span > span {color:#c8d2cc}
 #cpq-landing meter {display:block;width:100%;height:9px;margin:10px 0;accent-color:#7e9d84}
 #cpq-landing .cpql-architecture-link {display:inline-block;margin-top:20px;color:#f8f5ef}
 #cpq-landing .cpql-action {white-space:nowrap}
@@ -87,9 +90,50 @@ body:has(#cpq-landing) .site-shell > .nav, body:has(#cpq-landing) .site-shell > 
 #cpq-landing .cpql-sectionhead > p { justify-self:end; }
 #cpq-landing .cpql-costrow > :last-child { white-space:nowrap; }
 #cpq-landing .cpql-topline { flex-wrap:wrap; }
-#cpq-landing footer { flex-wrap:wrap; gap:1rem; }
 @media(max-width:760px) {
   #cpq-landing .cpql-sectionhead { grid-template-columns:1fr; gap:1.25rem; }
   #cpq-landing .cpql-sectionhead > p { justify-self:start; }
   #cpq-landing .cpql-quotegrid { grid-template-columns:1fr; }
+}
+
+#cpq-landing .cpql-hero > .cpql-pricing-pillars { max-width:760px; margin:0 auto 32px; font-size:13px; color:#526059; line-height:1.7; text-wrap:balance; }
+
+#cpq-landing .cpql-orders { border-top:1px solid #dedbd3; }
+#cpq-landing .cpql-order-stages { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; padding:0; margin:0 0 32px; list-style:none; }
+#cpq-landing .cpql-order-stages li { padding-top:18px; border-top:1px solid #bfcabe; }
+#cpq-landing .cpql-stage-number { display:block; margin-bottom:18px; color:#87432f; font-size:12px; }
+#cpq-landing .cpql-order-stages p { color:#5b685f; font-size:14px; }
+#cpq-landing .cpql-order-register { border:1px solid #dfe4dc; border-radius:12px; background:#fff; overflow:hidden; }
+#cpq-landing .cpql-register-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:20px 24px 0; }
+#cpq-landing .cpql-register-head h3 { margin:0; }
+#cpq-landing .cpql-table-scroll { overflow-x:auto; padding:12px 24px 20px; }
+#cpq-landing table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+#cpq-landing caption { text-align:left; padding-bottom:14px; }
+#cpq-landing :is(th,td) { padding:14px 12px; border-bottom:1px solid #e4e8df; white-space:nowrap; }
+#cpq-landing th { color:#5b685f; font-size:12px; font-weight:500; }
+#cpq-landing :is(th,td):first-child { padding-left:0; }
+#cpq-landing :is(th,td):last-child { text-align:right; padding-right:0; }
+#cpq-landing tbody tr:last-child td { border-bottom:0; }
+#cpq-landing .cpql-revenue { background:#e7ece6; }
+#cpq-landing .cpql-revenue-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
+#cpq-landing .cpql-revenue-metrics { display:grid; gap:18px; }
+#cpq-landing .cpql-revenue-metrics > div { padding-bottom:18px; border-bottom:1px solid #c4cfc4; }
+#cpq-landing .cpql-revenue-metrics :is(span,strong,small) { display:block; }
+#cpq-landing .cpql-revenue-metrics strong { font-size:clamp(26px,3vw,36px); line-height:1.3; font-weight:500; margin:6px 0; }
+#cpq-landing .cpql-revenue-metrics small { color:#5b685f; }
+#cpq-landing .cpql-revenue-trend { background:#162d23; color:#f8f5ef; border-radius:12px; padding:28px; }
+#cpq-landing .cpql-revenue-trend h3 { color:inherit; }
+#cpq-landing .cpql-revenue-trend ul { list-style:none; padding:0; margin:24px 0 0; display:grid; gap:24px; }
+#cpq-landing .cpql-revenue-trend li > div:first-child { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px; }
+#cpq-landing .cpql-revenue-trend b { font-weight:500; }
+#cpq-landing .cpql-revenue-track { height:8px; border-radius:8px; background:#3e5448; overflow:hidden; }
+#cpq-landing .cpql-revenue-track span { display:block; height:100%; background:#d28a6e; border-radius:8px; }
+#cpq-landing .cpql-data-note { margin-top:24px; color:#526059; font-size:12px; max-width:850px; }
+@media(max-width:760px) {
+  #cpq-landing .cpql-order-stages { grid-template-columns:1fr 1fr; }
+  #cpq-landing .cpql-revenue-grid { grid-template-columns:1fr; gap:24px; }
+}
+@media(max-width:420px) {
+  #cpq-landing .cpql-order-stages { gap:20px; }
+  #cpq-landing .cpql-revenue-trend { padding:20px; }
 }
