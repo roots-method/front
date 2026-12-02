@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Sans, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PrivacyModal from "@/components/PrivacyModal";
@@ -10,16 +10,18 @@ import "@/styles/index.css";
 import "@/styles/case-ledger.css";
 import "@/styles/warm-intelligence.css";
 
-// Instrument Sans is the public website type system. Inter is scoped to CPQ.
-const instrumentSans = Instrument_Sans({
-  subsets: ["latin"],
+// Repository-owned font files keep production builds independent of Google Fonts.
+// Instrument Sans serves the public site and CPQ landing; Inter serves the workspace.
+const instrumentSans = localFont({
+  src: "../public/fonts/instrument-sans/InstrumentSans-Latin-Variable.woff2",
+  weight: "400 700",
   variable: "--font-instrument-sans",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "900"],
+const inter = localFont({
+  src: "../public/fonts/inter/Inter-Latin-Variable.woff2",
+  weight: "100 900",
   variable: "--font-inter",
   display: "swap",
 });

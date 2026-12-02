@@ -9,7 +9,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 
 root = Path(__file__).resolve().parents[1]
-font = TTFont(sys.argv[1])
+font = TTFont(sys.argv[1] if len(sys.argv) > 1 else root / "public/fonts/instrument-sans/InstrumentSans-Latin-Variable.woff2")
 
 def text(value, x, y, size, weight=400, color='#14231F'):
     instance = instantiateVariableFont(font, {'wght': weight}, inplace=False)
