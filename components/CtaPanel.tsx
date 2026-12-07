@@ -70,7 +70,7 @@ export default function CtaPanel({
       {watermark ? (
         <img
           className="cta-panel__watermark"
-          src="/assets/arka-relay-outline-black.svg"
+          src="/assets/arka-sunrise.svg"
           alt=""
           aria-hidden="true"
         />

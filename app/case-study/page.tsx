@@ -35,9 +35,9 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
       url: pageUrl(study.slug),
       title,
       description: study.summary,
-      images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: `${study.title} — Arka case work` }],
+      images: [{ url: "/assets/arka-social-card-v3.png", width: 1200, height: 630, alt: `${study.title} — Arka case work` }],
     },
-    twitter: { card: "summary_large_image", title, description: study.summary, images: ["/assets/arka-social-card-v2.png"] },
+    twitter: { card: "summary_large_image", title, description: study.summary, images: ["/assets/arka-social-card-v3.png"] },
   };
 }
 

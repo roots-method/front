@@ -56,8 +56,8 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/assets/arka-relay-outline-black.svg", type: "image/svg+xml", sizes: "any" },
-      { url: "/assets/arka-relay-outline-white.svg", type: "image/svg+xml", sizes: "any", media: "(prefers-color-scheme: dark)" },
+      { url: "/assets/arka-sunrise.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/assets/arka-sunrise-light.svg", type: "image/svg+xml", sizes: "any", media: "(prefers-color-scheme: dark)" },
     ],
   },
   openGraph: {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
+    images: [{ url: "/assets/arka-social-card-v3.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     creator: "@_jazoo",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: ["/assets/arka-social-card-v2.png"],
+    images: ["/assets/arka-social-card-v3.png"],
   },
 };
 

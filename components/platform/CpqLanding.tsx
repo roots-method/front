@@ -17,7 +17,7 @@ export default function CpqLanding({ workbook }: { workbook: WorkbookGlance }) {
   const offer = new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(recommended);
   return <div id="cpq-landing">
     <nav className="cpq-nav" aria-label="CPQ navigation">
-      <Link className="cpql-logo" href="/cpq"><img src="/assets/arka-relay-outline-black.svg" alt="" width="30" height="24" /><span>Arka<span> / </span>CPQ</span></Link>
+      <Link className="cpql-logo" href="/cpq"><img src="/assets/arka-sunrise.svg" alt="" width="30" height="24" /><span>Arka<span> / </span>CPQ</span></Link>
       <div className="cpql-navlinks">
         <a href="#capabilities">Capabilities</a>
         <a href="#workflow">How it works</a>
@@ -101,7 +101,7 @@ export default function CpqLanding({ workbook }: { workbook: WorkbookGlance }) {
     <section className="cpql-closing"><div><h2>Bring one real quotation.</h2><p>Walk through its cost, capacity and commercial decisions with Arka.</p></div><Link className="cpql-action" href="/contact">Request a demo ↗</Link></section>
     <footer className="cpql-footer">
       <Link className="cpql-logo" href="/" aria-label="Arka home">
-        <img src="/assets/arka-relay-outline-white.svg" alt="" width="30" height="24" />
+        <img src="/assets/arka-sunrise-light.svg" alt="" width="30" height="24" />
         <span>Arka<span> / </span>CPQ</span>
       </Link>
       <button className="cpql-action" type="button" disabled title="CPQ sign-in is not available yet">Login</button>

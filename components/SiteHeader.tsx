@@ -55,7 +55,7 @@ export default function SiteHeader() {
       <a className="brand" href="/" aria-label="Arka home">
         <img
           className="brand__mark"
-          src="/assets/arka-relay-outline-black.svg"
+          src="/assets/arka-sunrise.svg"
           alt=""
           width={30}
           height={30}
@@ -73,7 +73,7 @@ export default function SiteHeader() {
                the panel here is the only immediate feedback a tap gets. */
             onClick={() => setOpen(false)}
           >
-            {item.label}
+            {item.label.charAt(0).toUpperCase() + item.label.slice(1).toLowerCase()}
           </a>
         ))}
       </nav>
