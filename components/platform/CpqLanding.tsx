@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import CpqMarketIntelligence from "./CpqMarketIntelligence";
 
 type WorkbookGlance = {
   booked: number;
@@ -65,15 +66,16 @@ export default function CpqLanding({ workbook }: { workbook: WorkbookGlance }) {
         ].map(([title,body])=><article className="cpql-feature" key={title}><h3>{title}</h3><p>{body}</p></article>)}
       </div>
     </section>
+    <CpqMarketIntelligence/>
     <section className="cpql-journey" id="workflow">
       <div><div className="cpql-eyebrow">How it works</div><h2>The context behind<br/>every commitment.</h2><p>Capture the operating knowledge your team relies on, then carry it through to the quote.</p></div>
-      <div>{[
+      <ol className="cpql-workflow-track" aria-label="Quote workflow">{[
         ["Receive and qualify","Product, quantity, specifications and requested date."],
         ["Calculate and review","Cost, available hours, margin floor and market evidence."],
         ["Approve and quote","A versioned offer with clear assumptions and terms."],
         ["Confirm and update","Recheck availability and reserve the accepted work."],
-      ].map(([title,body])=><div className="cpql-flowitem" key={title}><span aria-hidden="true">↳</span><div>{title}<small>{body}</small></div></div>)}
-      </div>
+      ].map(([title,body],index)=><li className="cpql-flowitem" key={title} style={{animationDelay:`${index * 2}s`}}><span className="cpql-workflow-dot" aria-hidden="true" style={{animationDelay:`${index * 2}s`}}/><div>{title}<small>{body}</small></div></li>)}
+      </ol>
     </section>
     <section className="cpql-section cpql-orders" id="orders">
       <div className="cpql-sectionhead"><div><div className="cpql-eyebrow">After the win</div><h2>Turn the accepted quote<br/>into an order.</h2></div><p>Carry the agreed price and delivery commitment forward. Keep sales and production working from the same order record.</p></div>
