@@ -36,7 +36,7 @@ export default function Architecture() {
   const select = (index:number) => { setStep(index); setPlaying(false); };
   return <div className="platform-app cpq-architecture">
     <header className="cpq-architecture__header">
-      <Link href="/cpq/platform" className="cpq-architecture__brand"><img src="/assets/arka-logo-mark.png" alt="Arka"/><span>Manufacturing CPQ</span></Link>
+      <Link href="/cpq/platform" className="cpq-architecture__brand"><img src="/assets/arka-sunrise.svg" alt="Arka"/><span>Manufacturing CPQ</span></Link>
       <Link href="/cpq/platform">Back to dashboard ↗</Link>
     </header>
     <main>

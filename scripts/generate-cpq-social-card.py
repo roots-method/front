@@ -24,13 +24,13 @@ def text(value, x, y, size, weight=400, color='#14231F'):
         cursor += glyph.width
     return f'<g aria-label="{value}" fill="{color}" transform="translate({x} {y}) scale({scale} {-scale})">'+''.join(paths)+'</g>'
 
-mark = (root/'public/assets/arka-relay-outline-black.svg').read_text()
+mark = (root/'public/assets/arka-sunrise.svg').read_text()
 mark = mark[mark.index('<path'):mark.rindex('</svg>')]
 svg = '''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
 <title id="title">Arka | Manufacturing CPQ</title>
 <desc id="desc">Turn every inquiry into a capacity-aware quote. Dynamic pricing informed by costs, factory capacity, and market benchmarks.</desc>
 <rect width="1200" height="630" fill="#F6F3ED"/>
-<g transform="translate(62 43) scale(.55)" fill="none" stroke="#14231F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">'''+mark+'</g>'
+<svg x="62" y="43" width="64" height="43" viewBox="87 51 116 78">'''+mark+'</svg>'
 svg += text('Arka / CPQ', 142, 84, 30, 600)
 svg += text('Manufacturing CPQ', 68, 169, 24, 500, '#A9452D')
 svg += text('Turn every inquiry into', 64, 262, 64, 500)

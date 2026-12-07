@@ -62,7 +62,7 @@ async function main() {
   const slide = presentation.slides.add();
   slide.background.fill = palette.canvas;
 
-  const logoBytes = new Uint8Array(await fs.readFile(path.join(workspaceDir, "public/assets/arka-logo.png")));
+  const logoBytes = new Uint8Array(await fs.readFile(path.join(workspaceDir, "public/assets/arka-sunrise.png")));
   const heroBytes = new Uint8Array(await fs.readFile(path.join(workspaceDir, "public/assets/arka-data-workflow-systems-hero.png")));
 
   slide.images.add({
