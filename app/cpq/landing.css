@@ -65,7 +65,7 @@ body:has(#cpq-landing) .site-shell > .nav, body:has(#cpq-landing) .site-shell > 
 #cpq-landing h1 {color:#14231f;font-weight:500}
 #cpq-landing .cpql-topline h2 {font-size:17px;letter-spacing:-.3px}
 #cpq-landing .cpql-logo {display:flex;align-items:center;gap:10px}
-#cpq-landing .cpql-logo img {width:30px;height:24px;object-fit:contain}
+#cpq-landing .cpql-logo img {width:38px;height:26px;object-fit:contain}
 #cpq-landing .cpql-logo > span {color:#14231f}
 #cpq-landing .cpql-logo > span > span {color:var(--accent)}
 #cpq-landing .cpql-footer .cpql-logo > span {color:#f8f5ef}

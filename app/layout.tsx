@@ -56,8 +56,8 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/assets/arka-relay-outline-black.svg", type: "image/svg+xml", sizes: "any" },
-      { url: "/assets/arka-relay-outline-white.svg", type: "image/svg+xml", sizes: "any", media: "(prefers-color-scheme: dark)" },
+      { url: "/assets/arka-sunrise.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/assets/arka-sunrise-light.svg", type: "image/svg+xml", sizes: "any", media: "(prefers-color-scheme: dark)" },
     ],
   },
   openGraph: {
