@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     title: "About Arka",
     description:
       "Systems that keep working. Partnerships built around the people who run them.",
-    images: [{ url: "/assets/arka-social-card-v2.png", width: 1200, height: 630, alt: "About Arka" }],
+    images: [{ url: "/assets/arka-social-card-v3.png", width: 1200, height: 630, alt: "About Arka" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "About Arka",
     description: "Systems that keep working. Partnerships built around the people who run them.",
-    images: ["/assets/arka-social-card-v2.png"],
+    images: ["/assets/arka-social-card-v3.png"],
   },
 };
 

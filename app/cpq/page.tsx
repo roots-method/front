@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     url: "/cpq",
     title: "Manufacturing CPQ | Turn every inquiry into a capacity-aware quote",
     description: "Dynamic pricing informed by costs, factory capacity, and market benchmarks.",
-    images: [{ url: "/assets/arka-cpq-social-card-v2.png", width: 1200, height: 630, type: "image/png", alt: "Arka Manufacturing CPQ: Turn every inquiry into a capacity-aware quote" }],
+    images: [{ url: "/assets/arka-cpq-social-card-v3.png", width: 1200, height: 630, type: "image/png", alt: "Arka Manufacturing CPQ: Turn every inquiry into a capacity-aware quote" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Manufacturing CPQ | Capacity-aware quotes",
     description: "Dynamic pricing informed by costs, factory capacity, and market benchmarks.",
-    images: ["/assets/arka-cpq-social-card-v2.png"],
+    images: ["/assets/arka-cpq-social-card-v3.png"],
   },
 };
 
