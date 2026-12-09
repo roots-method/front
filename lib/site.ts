@@ -1,4 +1,4 @@
-export const SITE_URL = "https://www.arkaflow.co";
+export const SITE_URL = "https://arkaflowhq.com";
 export const CONTACT_EMAIL = "build@arkaflow.co";
 export const BOOKING_URL = "https://calendar.notion.so/meet/sumit-ntn/arka";
 

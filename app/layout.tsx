@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: [{ url: "/assets/arka-social-card-v3.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
+    images: [{ url: "/assets/arka-social-card-v4.png", width: 1200, height: 630, alt: "Arka — Systems that move" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     creator: "@_jazoo",
     title: "Arka — Your AI digital partner",
     description: "Connected systems for enterprise operations that need to move with confidence.",
-    images: ["/assets/arka-social-card-v3.png"],
+    images: ["/assets/arka-social-card-v4.png"],
   },
 };
 

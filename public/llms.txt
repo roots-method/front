@@ -21,16 +21,16 @@ Mid-market companies that need to improve operating clarity, reduce execution dr
 
 ## Pages
 
-- [Home](https://www.arkaflow.co/)
-- [About](https://www.arkaflow.co/about)
-- [Our Flow](https://www.arkaflow.co/our-flow)
-- [Software](https://www.arkaflow.co/software)
-- [Products](https://www.arkaflow.co/products)
-- [Blog](https://www.arkaflow.co/blog)
-- [Contact](https://www.arkaflow.co/contact)
+- [Home](https://arkaflowhq.com/)
+- [About](https://arkaflowhq.com/about)
+- [Our Flow](https://arkaflowhq.com/our-flow)
+- [Software](https://arkaflowhq.com/software)
+- [Products](https://arkaflowhq.com/products)
+- [Blog](https://arkaflowhq.com/blog)
+- [Contact](https://arkaflowhq.com/contact)
 
 ## Blog
 
-- [When a workflow needs agents instead of another rule engine](https://www.arkaflow.co/blog/agents-vs-rule-engines): How to tell whether a decision needs deterministic rules or evidence-weighing agents.
-- [What actually goes into an ROI Blueprint](https://www.arkaflow.co/blog/inside-the-roi-blueprint): A walk through the scoping deliverable — current-state cost, intervention, measurement plan, risks.
-- [Finding your highest-value workflow before you automate anything](https://www.arkaflow.co/blog/finding-your-highest-value-workflow): Four signals that identify the costliest workflow rather than the loudest one.
+- [When a workflow needs agents instead of another rule engine](https://arkaflowhq.com/blog/agents-vs-rule-engines): How to tell whether a decision needs deterministic rules or evidence-weighing agents.
+- [What actually goes into an ROI Blueprint](https://arkaflowhq.com/blog/inside-the-roi-blueprint): A walk through the scoping deliverable — current-state cost, intervention, measurement plan, risks.
+- [Finding your highest-value workflow before you automate anything](https://arkaflowhq.com/blog/finding-your-highest-value-workflow): Four signals that identify the costliest workflow rather than the loudest one.
