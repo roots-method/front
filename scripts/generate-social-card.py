@@ -38,7 +38,7 @@ svg += text('AI systems for', 64, 295, 68, 500)
 svg += text('enterprise operations.', 64, 375, 68, 500)
 svg += text('Build. Automate. Augment with AI.', 68, 445, 25)
 svg += '<path d="M68 518H817" stroke="#D8D4CC"/>'
-svg += text('arkaflow.co', 68, 565, 23, 500)
+svg += text('arkaflowhq.com', 68, 565, 23, 500)
 svg += '''<g transform="translate(1010 305)" fill="none" stroke="#476558" stroke-width="1.4">
 <circle r="133"/><ellipse rx="64" ry="133"/><ellipse rx="133" ry="49"/>
 <path d="M-128-36Q0-125 128 36M-128 36Q0 125 128-36"/>

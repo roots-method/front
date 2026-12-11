@@ -3,39 +3,46 @@
    CPQ application is excluded so its product UI remains unchanged. */
 
 body:not(:has(.platform-app)) {
-  --warm-canvas: #f6f3ed;
-  --warm-ink: #14231f;
-  --warm-accent: #c85c3c;
-  --warm-accent-strong: #a9452d;
-  --warm-sage: #c8d2cc;
-  --warm-night: #10201c;
-  --warm-line: #d8d4cc;
-  --warm-light: #f8f5ef;
-  --warm-muted: #5e6964;
+  --warm-canvas: #fcfcfd;
+  /* Navy neutrals: ink, panels, surfaces and lines all lean toward the
+     cobalt accent so the system reads as one cool family, with terracotta
+     kept as the single warm note (the logo's sun). */
+  --warm-ink: #12213a;
+  /* Blue is the interactive accent: eyebrows, links, buttons, hovers.
+     Terracotta is kept for the sunrise logo's sun only. */
+  --warm-accent: #0047ab;
+  --warm-accent-strong: #003380;
+  --warm-accent-on-dark: #7aa5e8;
+  --warm-sun: #c85c3c;
+  --warm-sage: #eaf0fa;
+  --warm-night: #0e1a2b;
+  --warm-line: #dfe3ea;
+  --warm-light: #eef2f8;
+  --warm-muted: #5f6f82;
 
   --bg: var(--warm-canvas);
-  --bg-rgb: 246, 243, 237;
-  --surface: #fffdf9;
-  --surface-rgb: 255, 253, 249;
+  --bg-rgb: 252, 252, 253;
+  --surface: #ffffff;
+  --surface-rgb: 255, 255, 255;
   --inset: var(--warm-sage);
   --fg: var(--warm-ink);
   --muted: var(--warm-muted);
-  --label: #46544e;
-  --placeholder: #8b918d;
+  --label: #3c4a5e;
+  --placeholder: #8496ad;
   --line: var(--warm-line);
-  --nav-link: #58645e;
+  --nav-link: #4a5a6e;
   --eyebrow: var(--warm-accent-strong);
   --accent: var(--warm-accent);
   --accent-strong: var(--warm-accent-strong);
-  --accent-soft: #e3a18b;
-  --accent-rgb: 200, 92, 60;
+  --accent-soft: #7aa5e8;
+  --accent-rgb: 0, 71, 171;
   --data: #8b5c2b;
   --data-soft: #e2a84a;
   --data-rgb: 139, 92, 43;
-  --shadow: 0 1px 3px rgba(20, 35, 31, .05), 0 0 0 1px rgba(20, 35, 31, .06);
-  --shadow-strong: 0 20px 58px rgba(20, 35, 31, .1), 0 0 0 1px rgba(20, 35, 31, .06);
-  --canvas-glow: rgba(200, 92, 60, .07);
-  --grid-line: #e5dfd4;
+  --shadow: 0 1px 3px rgba(18, 33, 58, .05), 0 0 0 1px rgba(18, 33, 58, .06);
+  --shadow-strong: 0 20px 58px rgba(18, 33, 58, .1), 0 0 0 1px rgba(18, 33, 58, .06);
+  --canvas-glow: rgba(0, 71, 171, .07);
+  --grid-line: #e3e7ee;
   --grid-opacity: .2;
   background: var(--warm-canvas);
   color: var(--warm-ink);
@@ -97,7 +104,7 @@ html body:not(:has(.platform-app)) .site-shell .nav {
 
 html body:not(:has(.platform-app)) .site-shell .nav--scrolled {
   background: color-mix(in srgb, var(--warm-canvas) 94%, transparent);
-  box-shadow: 0 12px 34px rgba(20, 35, 31, .07);
+  box-shadow: 0 12px 34px rgba(18, 33, 58, .07);
 }
 
 html body:not(:has(.platform-app)) .site-shell .brand__mark {
@@ -127,7 +134,7 @@ html body:not(:has(.platform-app)) .site-shell .nav__link::after {
 }
 
 html body:not(:has(.platform-app)) .site-shell .nav__tools .btn--nav {
-  background: var(--warm-night);
+  background: var(--warm-accent);
   color: var(--warm-light);
   font-family: var(--font);
   font-weight: 500;
@@ -135,7 +142,7 @@ html body:not(:has(.platform-app)) .site-shell .nav__tools .btn--nav {
 
 html body:not(:has(.platform-app)) .site-shell .nav__tools .btn--nav:hover,
 html body:not(:has(.platform-app)) .site-shell .nav__tools .btn--nav:focus-visible {
-  background: var(--warm-accent);
+  background: var(--warm-accent-strong);
 }
 
 html body:not(:has(.platform-app)) .site-shell .nav__toggle {
@@ -253,7 +260,7 @@ body:has(.contact-editorial) {
 
 :is(.home-editorial__perspectives, .software-editorial__problems, .software-editorial__closing, .products-editorial__process, .about-editorial__team, .contact-editorial__perspective)
   :is(.home-editorial__eyebrow, .software-editorial__eyebrow, .products-editorial__eyebrow, .about-editorial__eyebrow, .contact-editorial__eyebrow) {
-  color: #e2a84a;
+  color: var(--warm-accent-on-dark);
 }
 
 .home-editorial__testimonial-grid,
@@ -277,19 +284,19 @@ body:has(.contact-editorial) {
 }
 
 :is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child) {
-  background: var(--warm-night);
+  background: var(--warm-accent);
   color: var(--warm-light);
   font-weight: 500;
 }
 
 :is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child):hover,
 :is(.home-editorial__button, .home-editorial__closing-button, .software-editorial__button, .software-editorial__closing-button, .products-editorial__closing-button, .about-editorial__closing a:first-child):focus-visible {
-  background: var(--warm-accent);
+  background: var(--warm-accent-strong);
   color: var(--warm-light);
 }
 
 body:not(:has(.platform-app)) .software-editorial__closing .software-editorial__closing-button {
-  background: #c85c3c;
+  background: var(--warm-accent);
   color: var(--warm-light);
 }
 
@@ -357,7 +364,7 @@ body:not(:has(.platform-app)) .software-editorial__closing .software-editorial__
 
 .submission-flow,
 .submission-flow__node--api {
-  background: #fffdf9;
+  background: #ffffff;
   border-color: var(--warm-line);
 }
 

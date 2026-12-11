@@ -38,6 +38,6 @@ svg += text('a capacity-aware quote.', 64, 340, 64, 500)
 svg += text('Dynamic pricing informed by costs, factory capacity,', 68, 412, 27)
 svg += text('and market benchmarks.', 68, 451, 27)
 svg += '<path d="M68 512H1132" stroke="#D8D4CC"/>'
-svg += text('arkaflow.co/cpq', 68, 568, 25, 500)
+svg += text('arkaflowhq.com/cpq', 68, 568, 25, 500)
 svg += '<circle cx="1118" cy="559" r="8" fill="#C85C3C"/></svg>'
 (root/'public/assets/arka-cpq-social-card.svg').write_text(svg)

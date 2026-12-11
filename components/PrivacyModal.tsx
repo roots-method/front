@@ -58,7 +58,7 @@ export default function PrivacyModal() {
 
           <h3>Who we are</h3>
           <p>
-            Arka (<a href="https://www.arkaflow.co">arkaflow.co</a>) builds intelligent software for
+            Arka (<a href="https://arkaflowhq.com">arkaflowhq.com</a>) builds intelligent software for
             enterprise operations. Contact:{" "}
             <a href="mailto:build@arkaflow.co">build@arkaflow.co</a>.
           </p>

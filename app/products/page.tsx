@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     title: "Products: Manufacturing CPQ and Arka ONE",
     description:
       "Explore the Manufacturing CPQ demo and workspace or CRM implementation.",
-    images: [{ url: "/assets/arka-social-card-v3.png", width: 1200, height: 630, alt: "Arka ONE connected business tools" }],
+    images: [{ url: "/assets/arka-social-card-v4.png", width: 1200, height: 630, alt: "Arka ONE connected business tools" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Products: Manufacturing CPQ and Arka ONE",
     description: "Explore the Manufacturing CPQ demo and workspace or CRM implementation.",
-    images: ["/assets/arka-social-card-v3.png"],
+    images: ["/assets/arka-social-card-v4.png"],
   },
 };
 
