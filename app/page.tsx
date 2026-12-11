@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ConnectedGlobe from "@/components/ConnectedGlobe";
+import SunriseHorizon from "@/components/SunriseHorizon";
 import { getPublishedCaseStudy } from "@/lib/case-studies";
 import { BOOKING_URL } from "@/lib/site";
 
@@ -102,7 +102,9 @@ export default function HomePage() {
       <section className="home-editorial__hero" aria-labelledby="home-title">
         <div className="home-editorial__hero-copy">
           <p className="home-editorial__eyebrow">AI systems for enterprise operations</p>
-          <h1 id="home-title">Turn operational friction into flow.</h1>
+          <h1 id="home-title">
+            Turn operational friction into <span className="home-editorial__accent">flow.</span>
+          </h1>
           <p className="home-editorial__lede">
             We build intelligent software that connects fragmented tools and removes manual handoffs.
           </p>
@@ -115,7 +117,7 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-        <ConnectedGlobe />
+        <SunriseHorizon />
       </section>
 
       {featuredCase && (

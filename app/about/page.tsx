@@ -71,8 +71,8 @@ export default function AboutPage() {
             friction instead of focus.
           </p>
           <p>
-            We partner with every scale of businesses, be it your small venture or you are ready to scale and with large scale enterprises. We genuinely see where time and margin quietly slip away,
-            then design simple solutions that make better execution.
+            We partner with businesses of every size, from small ventures to companies ready to scale and large enterprises. We genuinely see where time and margin quietly slip away,
+            then design simple solutions that improve execution.
           </p>
           <p>
             We blend meaningful automation with human judgment, and stay close from design through

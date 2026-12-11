@@ -60,7 +60,7 @@ const PROCESS = [
   {
     title: "AI Automation",
     duration: "Weeks 3–8",
-    body: "We are AI first company but we thoughtfully add where it's only necessary. We design and deploy automation around repeatable decisions, documents, customer operations, and data movement, built to your workflows rather than generic templates.",
+    body: "We're an AI-first company, but we add AI only where it's needed. We design and deploy automation around repeatable decisions, documents, customer operations, and data movement, built to your workflows rather than generic templates.",
   },
   {
     title: "Workflow Intelligence",

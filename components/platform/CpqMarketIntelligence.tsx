@@ -40,7 +40,7 @@ export default function CpqMarketIntelligence() {
         <div className="cpql-market-demohead"><h3>When the benchmark changes</h3><span>Illustrative model</span></div>
         <fieldset className="cpql-market-options"><legend>Explore a market scenario</legend>{scenarios.map((item, index) => <label key={item.label}><input type="radio" name="market-scenario" checked={selected === index} onChange={() => setSelected(index)}/><span>{item.label}</span></label>)}</fieldset>
         <div className="cpql-market-chart" role="img" aria-label={`Illustrative market benchmark movement: ${scenario.change > 0 ? "+" : ""}${scenario.change} percent. Selected benchmark ${money(benchmark)} per unit.`}>
-          <svg viewBox="0 0 360 108" aria-hidden="true"><path d="M8 22H350M8 54H350M8 86H350" stroke="#3c5547" strokeWidth="1"/><polyline points={scenario.points} fill="none" stroke="#e1a183" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/></svg>
+          <svg viewBox="0 0 360 108" aria-hidden="true"><path d="M8 22H350M8 54H350M8 86H350" stroke="#2c4168" strokeWidth="1"/><polyline points={scenario.points} fill="none" stroke="#7aa5e8" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/></svg>
           <div><span>Sample market movement</span><strong>{scenario.change > 0 ? "+" : ""}{scenario.change}%</strong></div>
         </div>
         <div className="cpql-market-result" aria-live="polite" aria-atomic="true">
