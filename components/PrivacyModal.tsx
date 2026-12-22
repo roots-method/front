@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/site";
 
 /**
  * Opened by any `[data-privacy-modal]` button anywhere on the page — the footer
@@ -60,7 +61,7 @@ export default function PrivacyModal() {
           <p>
             Arka (<a href="https://arkaflowhq.com">arkaflowhq.com</a>) builds intelligent software for
             enterprise operations. Contact:{" "}
-            <a href="mailto:build@arkaflow.co">build@arkaflow.co</a>.
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
           </p>
 
           <h3>What we collect</h3>
@@ -107,7 +108,7 @@ export default function PrivacyModal() {
           <h3>Your rights (GDPR / UK GDPR)</h3>
           <p>
             You have the right to access, correct, erase, restrict, or port your personal data, and
-            to object to processing. Email <a href="mailto:build@arkaflow.co">build@arkaflow.co</a>{" "}
+            to object to processing. Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>{" "}
             to exercise any right, and we respond within 30 days. You may also lodge a complaint with
             your local data protection authority.
           </p>

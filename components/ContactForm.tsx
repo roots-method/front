@@ -1,10 +1,11 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/site";
 
 // No backend: FormSubmit relays to the inbox. The honeypot field below
 // (`_gotcha`) is what filters the bots.
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/build@arkaflow.co";
+const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
 
 type Status = { message: string; type: "success" | "error" } | null;
 
@@ -46,7 +47,7 @@ export default function ContactForm() {
       });
     } catch {
       setStatus({
-        message: "Something went wrong. Please email us directly at build@arkaflow.co.",
+        message: `Something went wrong. Please email us directly at ${CONTACT_EMAIL}.`,
         type: "error",
       });
     } finally {
